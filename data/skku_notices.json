@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용] 소노케어랩 의료기기 개발 담당자 채용공고",
-    "site": "skku",
-    "title": "[채용] 소노케어랩 의료기기 개발 담당자 채용공고",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-03",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용] 경영지원부 회계 담당자 채용공고",
-    "site": "skku",
-    "title": "[채용] 경영지원부 회계 담당자 채용공고",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-03",
-    "notified": true
-  },
-  {
     "id": "https://www.skku.edu/skku/mobile/notice.do?mode=view&articleNo=125629",
     "site": "skku",
     "title": "[인공지능혁신융합대학사업단] AICOSS 5기 서포터즈모집 안내",
@@ -72,10 +54,10 @@
     "notified": true
   },
   {
-    "id": "https://eee.skku.edu/eee/notice.do#2026학년도 현장실습 전공적합성 확인서 제출 안내",
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225671",
     "site": "eee",
     "title": "2026학년도 현장실습 전공적합성 확인서 제출 안내",
-    "url": "https://eee.skku.edu/eee/notice.do",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225671",
     "posted_date": "2026-09-16",
     "first_seen": "2026-10-04",
     "notified": true
@@ -108,10 +90,10 @@
     "notified": true
   },
   {
-    "id": "https://eee.skku.edu/eee/notice.do#2026년 하반기 현대모비스-성균관대학교 미래모빌리티 채용연계 트랙 장학생 모집",
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225631",
     "site": "eee",
     "title": "2026년 하반기 현대모비스-성균관대학교 미래모빌리티 채용연계 트랙 장학생 모집",
-    "url": "https://eee.skku.edu/eee/notice.do",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225631",
     "posted_date": null,
     "first_seen": "2026-10-04",
     "notified": true
@@ -1017,28 +999,28 @@
     "notified": true
   },
   {
-    "id": "https://eee.skku.edu/eee/notice.do#[필독-전자전기공학부] 2026-2학기 졸업평가 안내",
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225635",
     "site": "eee",
     "title": "[필독-전자전기공학부] 2026-2학기 졸업평가 안내",
-    "url": "https://eee.skku.edu/eee/notice.do",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225635",
     "posted_date": "2026-09-16",
     "first_seen": "2026-10-12",
     "notified": true
   },
   {
-    "id": "https://eee.skku.edu/eee/notice.do#2026-2학기 전자전기공학부 자율주행캡스톤디자인 졸업평가 일정",
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225877",
     "site": "eee",
     "title": "2026-2학기 전자전기공학부 자율주행캡스톤디자인 졸업평가 일정",
-    "url": "https://eee.skku.edu/eee/notice.do",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225877",
     "posted_date": "2026-09-21",
     "first_seen": "2026-10-12",
     "notified": true
   },
   {
-    "id": "https://eee.skku.edu/eee/notice.do#2026-2학기 전자전기공학부 종합설계프로젝트 졸업평가 일정",
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225874",
     "site": "eee",
     "title": "2026-2학기 전자전기공학부 종합설계프로젝트 졸업평가 일정",
-    "url": "https://eee.skku.edu/eee/notice.do",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225874",
     "posted_date": "2026-09-21",
     "first_seen": "2026-10-12",
     "notified": true
@@ -4488,6 +4470,33 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": null,
     "first_seen": "2026-11-26",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229118",
+    "site": "eee",
+    "title": "2027학년도 1학기 학부·대학원 연계과정(舊학석사연계과정) 신청 안내(11/30~12/11)",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229118",
+    "posted_date": "2026-11-26",
+    "first_seen": "2026-11-29",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229060",
+    "site": "eee",
+    "title": "[수강생 모집] 2027 동계방학 STM32 기반 Physical AI 및 Edge AI 실습 교육",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229060",
+    "posted_date": "2026-11-25",
+    "first_seen": "2026-11-29",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=138601",
+    "site": "skku",
+    "title": "2026년 8월 학위수여자 학위복 대여 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=138601",
+    "posted_date": "2026-08-10",
+    "first_seen": "2026-11-29",
     "notified": true
   }
 ]
