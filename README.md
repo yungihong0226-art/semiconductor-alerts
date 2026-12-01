@@ -1,21 +1,14 @@
 # 반도체 공모전/교육/지원사업/인턴십/서포터즈 & 성균관대 공지사항 트래커
 
-마지막 업데이트: 2026-11-30 09:09 KST
+마지막 업데이트: 2026-12-01 09:07 KST
 
-**전체 진행중: 20건** (공모전 0건 · 교육 17건 · 지원사업 2건 · 인턴십 1건 · 서포터즈 0건)
+**전체 진행중: 18건** (공모전 0건 · 교육 16건 · 지원사업 2건 · 인턴십 0건 · 서포터즈 0건)
 
-⚠️ 이 목록은 웹 검색과 주요 기관 직접 확인 기반이며, 교수님 추천·학과 게시판·에브리타임같은 교내 채널은 포함되지 않습니다. 아래 플랫폼/기관도 주기적으로 직접 확인하세요: [위비티](https://www.wevity.com) | [씨굿](https://www.thinkcontest.com) | [링커리어](https://linkareer.com) | [올콘](https://www.all-con.co.kr) | [캠퍼스픽](https://www.campuspick.com) | [KSIA교육](https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040) | [서울대ISRC](https://isrc.snu.ac.kr/edu/) | [나노종합기술원](https://www.nnfc.re.kr/bbs/BBSMSTR_000000000001/list.do) | [IDEC교육](https://academy.idec.or.kr/track/apply/list/)
+⚠️ 이 목록은 웹 검색과 주요 기관 직접 확인 기반이며, 교수님 추천·학과 게시판·에브리타임같은 교내 채널은 포함되지 않습니다. 아래 플랫폼/기관도 주기적으로 직접 확인하세요: [위비티](https://www.wevity.com) | [씨굿](https://www.thinkcontest.com) | [링커리어](https://linkareer.com) | [올콘](https://www.all-con.co.kr) | [캐퍼스픽](https://www.campuspick.com) | [KSIA교육](https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040) | [서울대ISRC](https://isrc.snu.ac.kr/edu/) | [나노종합기술원](https://www.nnfc.re.kr/bbs/BBSMSTR_000000000001/list.do) | [IDEC교육](https://academy.idec.or.kr/track/apply/list/)
 
-## 교육 (17건)
+## 교육 (16건)
 
-#### 텔레칩스 차량용 반도체 임베디드 스쿨 6기 교육생 모집 (D-0)
-- 주최: 한국전파진흥협회(RAPA) / 텔레칩스
-- 모집기간: 2026-11-02 ~ 2026-11-30
-- 모집대상: 국민내일배움카드 발급 가능자, 4년제 대졸(예정) 미취업자·전기전자컴퓨터 전공 우대
-- 설명: 차량용 반도체 임베디드SW 실무교육 6기 교육생 모집(K-디지털 트레이닝)
-- 링크: https://edu.rapa.or.kr/recruitment/1257
-
-#### 전북대학교 전력반도체 커스터마이징 과정 (재직자 대상) (D-121)
+#### 전북대학교 전력반도체 커스터마이징 과정 (재직자 대상) (D-120)
 - 주최: 한국반도체산업협회(KSIA) 반도체인프라활용현장인력양성사업 - 전북대학교
 - 모집기간: 2026-08-26 ~ 2027-03-31
 - 모집대상: 반도체 산업 재직자 (인원제한 없음)
@@ -129,7 +122,7 @@
 
 ## 지원사업 (2건)
 
-#### 2026년 반도체융합전공 역량강화 지원 프로그램 (D-31)
+#### 2026년 반도체융합전공 역량강화 지원 프로그램 (D-30)
 - 주최: 전남대학교 반도체특성화대학사업단
 - 모집기간: 2026-04-15 ~ 2026-12-31
 - 모집대상: 전남대 반도체융합전공 재학생
@@ -143,26 +136,22 @@
 - 설명: 반도체 전공트랙 실무형 인재양성을 위한 성균관대 학부생 상시 모집(장학·인턴 연계 등 지원)
 - 링크: https://isrc-skku.co.kr/gboard/bbs/board.php?bo_table=notice&wr_id=71
 
-## 인턴십 (1건)
-
-#### 반도체 Reliability Engineer(신뢰성 평가) 채용연계형 인턴 채용 (마감일 미정)
-- 주최: ASE코리아(천안사업장)
-- 모집기간: 확인필요
-- 모집대상: 고졸 이상, 전공 무관 (재학·휴학 여부 확인필요)
-- 설명: 반도체 신뢰성 평가 직무 인턴(1명, 12개월, 정규직 전환 검토) 상시 채용
-- 링크: https://linkareer.com/activity/352775
-
 ---
-오늘의 institution_rotation_index: 0 (연세대 반도체특성화대학 사업단, 고려대 반도체공학, 삼성전자 미래기술육성재단, 한양대 반도체공학과, 경기도 반도체산업전문인력양성사업, 나노기술연구협의회 나노기술교육과정, UST 동계/하계 연구인턴십)
+오늘의 institution_rotation_index: 1 (서울대 반도체공동연구소, 동국대 반도체부트캠프사업단, 홍익대 반도체부트캠프사업단, 단국대 첨단산업인재양성부트캠프, 인하공업전문대학 부트캠프, GIST 동계/하계 인턴십, DGIST 대학원 동계/하계 인턴 프로그램)
 
-오늘(2026-11-30) 그룹 F/A/B/C(rotation 0)/D/E 전체 검색을 수행했으나, URL 품질 규칙(개별 상세 게시물 URL 필수)을 통과하는 신규 항목을 찾지 못했습니다. 기존 20건의 마감일(D-day)만 오늘 날짜 기준으로 재계산했습니다.
+오늘(2026-12-01) 그룹 F/A/B/C(rotation 1)/D/E 전체 검색을 수행했습니다. F그룹 5개 사이트는 모두 EGRESS_BLOCKED로 WebSearch(도메인 제한)로 대체 확인했습니다. 검색 과정에서 linkareer.com/activity/352775(ASE코리아 신뢰성평가 인턴) 공고가 실제로는 2026-10-02에 이미 마감되었음을 확인해 closed로 정정했고, edu.rapa.or.kr/recruitment/1257(deadline 2026-11-30)도 마감 처리했습니다. URL 품질 규칙(개별 상세 게시물 URL 필수)을 통과하는 신규 항목은 발견하지 못했습니다 — 검색된 후보(삼성 갤럭시 서포터즈 7기, SK하이닉스 앰버서더, IDEC 챌린지 등)는 모두 이미 접수가 마감되었거나 구체적 상세 URL을 확인할 수 없어 제외했습니다.
 
 ## 성균관대 공지사항
 
 ### 전자전기공학부 학부공지 (eee.skku.edu)
 
+- [[취업] LG디스플레이 하반기 신입사원 채용](https://eee.skku.edu/eee/notice_job.do) — 날짜 미확인
 - [2027학년도 1학기 학부·대학원 연계과정(舊학석사연계과정) 신청 안내(11/30~12/11)](https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229118) — 2026-11-26
 - [[수강생 모집] 2027 동계방학 STM32 기반 Physical AI 및 Edge AI 실습 교육](https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229060) — 2026-11-25
+- [사임당장학금 신청 안내 (마감 2026-10-19 15:00)](https://eee.skku.edu/eee/notice.do) — 날짜 미확인
+- [대학원 한마당 안내](https://eee.skku.edu/eee/notice_total.do) — 날짜 미확인
+- [[취업][LG Display] 2026 하반기 LG Display 신입사원 / LGenius Master 채용 (~9/16(수) 17:00)](https://eee.skku.edu/eee/notice_job.do) — 날짜 미확인
+- [[취업][현대모비스] 26년 6월 채용전환형 인턴채용 (~7/10(금) 11:00)](https://eee.skku.edu/eee/notice_job.do) — 날짜 미확인
 - [반도체설계교육센터(IDEC) 수강생 모집(~11/25(수)까지 선착순 신청)](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138883&itemId=A22140A6B7995172727B50F446CEA642WUPHZK) — 2026-11-20
 - [[중요] 2026학년도 2학기 기말시험 응시 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138879&itemId=9BFA60F1932C9160171A52B76F6CFF15CMMPMG) — 2026-11-20
 - [2026학년도 2학기 기말강의평가 시행 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138879&itemId=264347F243CDB3A64A00D1E5C7430EDDJBXAWP) — 2026-11-20
@@ -171,28 +160,23 @@
 - [[두산로보틱스] AI·로봇 엔지니어 양성과정(초급) - 13기 모집](https://eee.skku.edu/eee/notice.do?mode=view&articleNo=228684) — 2026-11-18
 - [2026학년도 학사 과정 겨울 계절 수업 안내](https://eee.skku.edu/eee/notice.do?mode=view&articleNo=228550) — 2026-11-16
 - [[학생인재개발팀/대학일자리플러스센터] 2026 하반기 합격자 선배와 함께하는 한국은행 입행설명회](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138882&itemId=2CF660EC4D9574A0C57BF3D676CDCC36RZAQKR) — 2026-11-16
-- [[학생인재개발팀/대학일자리플러스센터] (인사캠) 고려해운(주) 채용상담회](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138882&itemId=6EC79E3E41C1A8F4431ADE3B6D4751B0LZNGCJ) — 2026-11-13
-- [[해외석학 초청 세미나] Active Inference: Toward Artificial General Intelligence (AGI)](https://eee.skku.edu/eee/notice.do?mode=view&articleNo=228432) — 2026-11-12
-- [2026년 수요자 맞춤형 연구윤리 정기교육 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138886&itemId=B8EFEEF0227C715F0DD1E9B77FDBBE62XWVUEJ) — 2026-11-11
-- [[기숙사] 2026학년도 겨울방학 기숙사 입사생 모집 안내(명륜학사/봉룡학사)](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138886&itemId=FF5BBA8F89C245B352BD4C7BFD0BFC97AQGYGW) — 2026-11-11
-- [[학생인재개발팀/대학일자리플러스센터] (인사캠) 뱅크샐러드금융서비스 채용설명회](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138882&itemId=10EDEAD05B0A907EECF86FE9053572E5OYXUEW) — 2026-11-11
 
 ### 성균관대 종합공지 (skku.edu)
 
 - [AI 대전환과 일의 미래 포럼](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-26
+- [2026학년도 도전학기 운영계획](https://www.skku.edu/skku/campus/skk_comm/notice02.do?mode=download&articleNo=137564&attachNo=115802) — 날짜 미확인
+- [성균융합원 응용AI융합학부 자체직원 채용](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜 미확인
+- [[채용/모집] 수학과사무실 행정업무 조교 채용 (~11/18(수))](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜 미확인
+- [[채용/모집] 배터리학과 행정직원 모집 (~11/20 마감)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜 미확인
+- [[채용/모집] 이차전지연구센터 행정직원 모집 (~11/20 마감)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜 미확인
+- [2027년 한국지도자육성재단 신규장학생 신청 안내 (~11.06(금) 13:00까지)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜 미확인
+- [2027학년도 1학기 융합연구학점제 신청 안내 (~11/25)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜 미확인
+- [2026학년도 2학기 예비군 훈련 출석 인정 처리 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜 미확인
+- [삼성융합의과학원 국제심포지엄 사전등록 안내 (~11/30)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜 미확인
+- [대학교육혁신 워크숍 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜 미확인
+- [[성균관대학교 2026년도 졸업앨범 촬영 및 제작 업체 선정 입찰공고]](https://student.skku.edu/student/notice2.do?mode=view&articleNo=62636) — 날짜 미확인
 - [[채용/모집] [운용재] 2026년 기술고시반 신입실원 상시모집 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-19
-- [[채용/모집] 성균관대학교 2027 신규 국내 특허협약사무소 모집 공고(~11/30 오후 4시)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
 - [삼성SDI-SKKU 이차전지산학협력연구센터 행정직원 모집(~11/20)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
 - [성균관대학교 배터리학과 행정직원 모집(~11/20)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
-- [성균융합원행정실 자체계약직원 채용 공고](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
-- [(사)한국건설교통신기술협회 "미래 건설교통신기술인" 장학생 선발 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
-- [SKKU UNITE 프리 텍스코어 참가자 모집(11/28~29)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
-- [제28차 대학교육혁신 워크숍 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
-- [[채용/모집] 자연과학대학 행정조교 채용 (~11/26(목))](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-13
-- [성균관대학교 교직원(정규직) 2차 면접 합격자 발표](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-13
-- [2026 제2회 성균관대학교 삼성융합의과학원 국제심포지엄 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-13
-- [[채용/모집] 2026 하반기 교직원(정규직) 신규채용 2차 면접전형 합격자 발표](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-13
-- [자연과학대학 행정조교 채용(~11/26(목))](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-13
-- [자연과학대학 수학과사무실 행정업무 조교 채용 (~11/18(수)까지)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-13
 
-오늘(2026-11-30) 신규 감지: 0건 (전자전기공학부 학부공지, 성균관대 종합공지 모두). 두 사이트 모두 EGRESS_BLOCKED로 직접 접속이 차단되어 도메인 제한 WebSearch로 대체 확인했으며, 기존에 이미 기록된 공지 외 신규 게시물은 확인되지 않았습니다.
+오늘(2026-12-01) 신규 감지: 0건 (전자전기공학부 학부공지, 성균관대 종합공지 모두). 두 사이트 모두 EGRESS_BLOCKED로 직접 접속이 차단되어 도메인 제한 WebSearch로 대체 확인했으며, 검색 인덱스에 반영된 범위 내에서는 기존에 이미 기록된 공지(최신 2026-10-30 전후) 외 신규 게시물을 확인하지 못했습니다. 검색엔진 색인 지연으로 11/28~12/1 사이 실제 게시물이 있었더라도 이번 실행에서 누락되었을 수 있습니다.
