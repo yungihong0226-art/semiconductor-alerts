@@ -1,50 +1,5 @@
 [
   {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#법학전문대학원 행정조교 모집 안내 (~10.14)",
-    "site": "skku",
-    "title": "법학전문대학원 행정조교 모집 안내 (~10.14)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-02",
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#사학과 4단계 BK21 행정실무자 모집",
-    "site": "skku",
-    "title": "사학과 4단계 BK21 행정실무자 모집",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-02",
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026-2학기 의료 인공지능 특화 융합인재 양성 사업 참여 학생 모집 설명회 개최 및 참가 신청 안내",
-    "site": "skku",
-    "title": "2026-2학기 의료 인공지능 특화 융합인재 양성 사업 참여 학생 모집 설명회 개최 및 참가 신청 안내",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-03",
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#메타버스기반방사선안전ICT연구센터 행정 업무 계약직 채용 공고",
-    "site": "skku",
-    "title": "메타버스기반방사선안전ICT연구센터 행정 업무 계약직 채용 공고",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#AI응용공학과(일반대학원) 2027학년도 전기 대학원 신입생 모집",
-    "site": "skku",
-    "title": "AI응용공학과(일반대학원) 2027학년도 전기 대학원 신입생 모집",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026학년도 2학기 자연과학기반영역(BSM) 공동시험(중간) 일정 및 장소 안내 [자연과학캠퍼스]",
     "site": "skku",
     "title": "2026학년도 2학기 자연과학기반영역(BSM) 공동시험(중간) 일정 및 장소 안내 [자연과학캠퍼스]",
@@ -4497,6 +4452,51 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-02",
     "first_seen": "2026-12-03",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 성균관대학교 소프트웨어융합대학장 비서 채용(~12/08(화) 15시)",
+    "site": "skku",
+    "title": "[채용/모집] 성균관대학교 소프트웨어융합대학장 비서 채용(~12/08(화) 15시)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 성균관대학교(자연과학캠퍼스) 피지컬AI사업단 행정직원 채용공고",
+    "site": "skku",
+    "title": "[채용/모집] 성균관대학교(자연과학캠퍼스) 피지컬AI사업단 행정직원 채용공고",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[실감미디어공학과] 보고서 작성 지원 근로장학생 모집 (지원마감:~12/7)",
+    "site": "skku",
+    "title": "[실감미디어공학과] 보고서 작성 지원 근로장학생 모집 (지원마감:~12/7)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2027년도 농협장학관 생활생 모집 공고",
+    "site": "skku",
+    "title": "2027년도 농협장학관 생활생 모집 공고",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-12-03",
+    "first_seen": "2026-12-04",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[인공지능혁신융합대학사업단] 서울과학기술대학교 동계 인공지능 SCI 부트캠프 안내",
+    "site": "skku",
+    "title": "[인공지능혁신융합대학사업단] 서울과학기술대학교 동계 인공지능 SCI 부트캠프 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-12-03",
+    "first_seen": "2026-12-04",
     "notified": true
   }
 ]

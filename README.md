@@ -1,61 +1,19 @@
 # 반도체 공모전/교육/지원사업/인턴십/서포터즈 + 성균관대 공지 알리미
 
-마지막 업데이트: 2026-12-03 09:03 KST
+마지막 업데이트: 2026-12-04 09:03 KST
 
-전체 진행중: 18건 (신규 1건) | 공모전 0건 | 교육 15건 | 지원사업 2건 | 인턴십 0건 | 서포터즈 1건
+전체 진행중: 18건 (신규 0건) | 공모전 0건 | 교육 15건 | 지원사업 2건 | 인턴십 0건 | 서포터즈 1건
 
-⚠️ 이 목록은 웹 검색과 주요 기관 직접 확인 기반이며, 교수님 추천·학과 게시판·에브리타임같은 교내 채널은 포함되지 않습니다. 아래 플랫폼/기관도 주기적으로 직접 확인하세요: [위비티](https://www.wevity.com) | [씨굿](https://www.thinkcontest.com) | [링커리어](https://linkareer.com) | [올콘](https://www.all-con.co.kr) | [캐퍼스픽](https://www.campuspick.com) | [KSIA교육](https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040) | [서울대ISRC](https://isrc.snu.ac.kr/edu/) | [나노종합기술원](https://www.nnfc.re.kr/bbs/BBSMSTR_000000000001/list.do) | [IDEC교육](https://academy.idec.or.kr/track/apply/list/)
+⚠️ 이 목록은 웹 검색과 주요 기관 직접 확인 기반이며, 교수님 추천·학과 게시판·에브리타임같은 교내 채널은 포함되지 않습니다. 아래 플랫폼/기관도 주기적으로 직접 확인하세요: [위비티](https://www.wevity.com) | [씨굿](https://www.thinkcontest.com) | [링커리어](https://linkareer.com) | [올콘](https://www.all-con.co.kr) | [캠퍼스픽](https://www.campuspick.com) | [KSIA교육](https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040) | [서울대ISRC](https://isrc.snu.ac.kr/edu/) | [나노종합기술원](https://www.nnfc.re.kr/bbs/BBSMSTR_000000000001/list.do) | [IDEC교육](https://academy.idec.or.kr/track/apply/list/)
 
 ## 교육 (15건)
 
-#### 전북대학교 전력반도체 커스터마이징 과정 (재직자 대상) (D-118)
+#### 전북대학교 전력반도체 커스터마이징 과정 (재직자 대상) (D-117)
 - 주최: 한국반도체산업협회(KSIA) 반도체인프라활용현장인력양성사업 - 전북대학교
 - 모집기간: 2026-08-26 ~ 2027-03-31
 - 모집대상: 반도체 산업 재직자 (인원제한 없음)
 - 설명: 반도체 산업 재직자 대상 전력반도체 커스터마이징 실무 교육과정
 - 링크: https://infra.ksia.or.kr/user/Wo/WoUser0101V.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0039&TOP_MENU_CODE=MENU0040&WO_SEQ=153
-
-#### 2026 반도체설계 캠퍼스 시즌 3: 반도체 기초 집중 특강 (마감일 미정)
-- 주최: 한국반도체공학회(THEISE)
-- 모집기간: 확인필요
-- 모집대상: 대학(원)생 전반 (확인필요)
-- 설명: 학부생 대상 반도체 설계·소자·공정 기초 온라인 집중 특강 시리즈
-- 링크: https://www.theise.org/?kboard_id=20&mod=document&uid=786
-
-#### 2027년 반도체 분야 취업준비생 모집 (기숙사·식사 무료제공) (마감일 미정)
-- 주최: 확인필요
-- 모집기간: 확인필요
-- 모집대상: 확인필요
-- 설명: 반도체 취업연계 교육생 모집, 기숙사·식사 무료 제공
-- 링크: https://linkareer.com/activity/356734
-
-#### AI 반도체: CPU와 AI가속기 설계 실습 (마감일 미정)
-- 주최: 코멘토(Comento)
-- 모집기간: 확인필요
-- 모집대상: 확인필요
-- 설명: AI 반도체 입문자를 위한 CPU 설계부터 AI 가속기 설계까지 실습 과정
-- 링크: https://boottent.com/camps/comento-aisemiconductor_20251209164942
-
-#### AI를 활용한 반도체 공정 장비 데이터 분석 전문가 양성과정 (마감일 미정)
-- 주최: 더인에듀(Thein) / AI+X(융합) 아카데미
-- 모집기간: 확인필요
-- 모집대상: 취업준비생 대상 공고(교육비 무료, 인턴십 연계), 재학생 해당여부 확인필요
-- 설명: AI로 반도체 공정·장비 데이터를 분석하는 전문가 양성, 인턴십 연계 과정
-- 링크: https://boottent.com/camps/thein-semicon_20260929170931637
-
-#### SETEC 반도체장비기술교육센터 2026년 연간교육과정 (마감일 미정)
-- 주최: 한국공학대학교 반도체장비기술교육센터(SETEC)
-- 모집기간: 확인필요
-- 모집대상: 확인필요
-- 설명: 반도체 장비·공정 실무 교육을 연중 다회차로 운영하는 교육센터 과정
-- 링크: https://setec.koreatech.ac.kr/bbs/bbs/board.php?bo_table=gongji&wr_id=405
-
-#### [산업체 재직자] 반도체 12인치 ArF-immersion Scanner Lithography 용 응용소재 특성의 이해 (마감일 미정)
-- 주최: 나노종합기술원(NNFC)
-- 모집기간: 2026-12-10 ~ 2026-12-12
-- 모집대상: 산업체 재직자
-- 설명: 산업체 재직자 대상 12인치 ArF-immersion 리소그래피 응용소재 교육(12/10~12/12)
-- 링크: https://www.nnfc.re.kr/prog/bbsArticle/BBSMSTR_000000000001/view.do?nttId=B000000005242Yg3cR4
 
 #### 나노기술교육과정(소자공정·측정분석) 교육생 모집 (마감일 미정)
 - 주최: 나노기술연구협의회(KONTRS)
@@ -64,26 +22,26 @@
 - 설명: 나노소자 공정 및 측정분석 분야 이론-실습 연계 전문인력 양성교육
 - 링크: https://www.kontrs.or.kr/36/?idx=3120158&bmode=view
 
-#### 반도체 IP-SoC 통합 설계 이해 (마감일 미정)
-- 주최: 한국반도체아카데미(KSIA)
+#### 온디바이스 AI 반도체설계 국비 취업 교육생 모집 (마감일 미정)
+- 주최: 대한상공회의소 경기인력개발원
 - 모집기간: 확인필요
-- 모집대상: 확인필요
-- 설명: 반도체 IP 기반 SoC 통합 설계에 대한 이해를 다루는 교육과정
-- 링크: https://boottent.com/camps/ksia-ipsoc_20260919032538237
+- 모집대상: 국민내일배움카드 발급 가능자, 대학 졸업(예정)자, 이공계열 전공자
+- 설명: 이공계생 대상 반도체 설계·임베디드 SW 취업 전액 국비지원 교육과정
+- 링크: https://kg.korchamhrd.net/education/professionalSkillEduDetail.do?rootMenuId=3416&menuId=3422&gaebalwon_cd=04000&gwajeong_no=M2026011
 
-#### 반도체 공정/설비 데이터분석: 공정 평가 및 최적화 (feat. Excel) (마감일 미정)
-- 주최: 부트텐트 반도체·디스플레이 (내일도렛유인 과정)
+#### SETEC 반도체장비기술교육센터 2026년 연간교육과정 (마감일 미정)
+- 주최: 한국공학대학교 반도체장비기술교육센터(SETEC)
 - 모집기간: 확인필요
 - 모집대상: 확인필요
-- 설명: 엑셀을 활용한 반도체 공정/설비 데이터 분석 및 공정 평가·최적화 실습 교육
-- 링크: https://boottent.com/camps/letuinedu-scexcel_20251001113129
+- 설명: 반도체 장비·공정 실무 교육을 연중 다회차로 운영하는 교육센터 과정
+- 링크: https://setec.koreatech.ac.kr/bbs/bbs/board.php?bo_table=gongji&wr_id=405
 
-#### 반도체 설계 개론 (Verilog HDL) (마감일 미정)
-- 주최: 한국반도체아카데미(KSIA)
+#### 반도체설계트랙 마이크로디그리 참여 학생 모집 안내 (마감일 미정)
+- 주최: 성균관대학교 산학밀착형 차세대 반도체 융합인력 양성 사업단
 - 모집기간: 확인필요
-- 모집대상: 확인필요
-- 설명: Verilog HDL을 활용한 반도체 설계 기초 이론 및 실습 교육
-- 링크: https://boottent.com/camps/ksia-design_20260922033028656
+- 모집대상: 성균관대 3,4학년 재학생 (확인필요)
+- 설명: 반도체설계트랙 마이크로디그리 이수를 위한 참여 학생 상시 모집(장학금 등 지원)
+- 링크: https://nextsemi-skku.co.kr/bbs/board.php?bo_table=skku2_notice&wr_id=81
 
 #### 반도체 제조공정 및 소부장 기술의 이해 (미취업자 대상) (마감일 미정)
 - 주최: 한국반도체아카데미(KSIA)
@@ -99,23 +57,65 @@
 - 설명: 반도체 패키지·테스트 공정기술 심화 전문가 양성 교육 프로그램
 - 링크: https://boottent.com/camps/ksia-packagetest_20260922033025466
 
-#### 반도체설계트랙 마이크로디그리 참여 학생 모집 안내 (마감일 미정)
-- 주최: 성균관대학교 산학밀착형 차세대 반도체 융합인력 양성 사업단
+#### 반도체 설계 개론 (Verilog HDL) (마감일 미정)
+- 주최: 한국반도체아카데미(KSIA)
 - 모집기간: 확인필요
-- 모집대상: 성균관대 3,4학년 재학생 (확인필요)
-- 설명: 반도체설계트랙 마이크로디그리 이수를 위한 참여 학생 상시 모집(장학금 등 지원)
-- 링크: https://nextsemi-skku.co.kr/bbs/board.php?bo_table=skku2_notice&wr_id=81
+- 모집대상: 확인필요
+- 설명: Verilog HDL을 활용한 반도체 설계 기초 이론 및 실습 교육
+- 링크: https://boottent.com/camps/ksia-design_20260922033028656
 
-#### 온디바이스 AI 반도체설계 국비 취업 교육생 모집 (마감일 미정)
-- 주최: 대한상공회의소 경기인력개발원
+#### 반도체 IP-SoC 통합 설계 이해 (마감일 미정)
+- 주최: 한국반도체아카데미(KSIA)
 - 모집기간: 확인필요
-- 모집대상: 국민내일배움카드 발급 가능자, 대학 졸업(예정)자, 이공계열 전공자
-- 설명: 이공계생 대상 반도체 설계·임베디드 SW 취업 전액 국비지원 교육과정
-- 링크: https://kg.korchamhrd.net/education/professionalSkillEduDetail.do?rootMenuId=3416&menuId=3422&gaebalwon_cd=04000&gwajeong_no=M2026011
+- 모집대상: 확인필요
+- 설명: 반도체 IP 기반 SoC 통합 설계에 대한 이해를 다루는 교육과정
+- 링크: https://boottent.com/camps/ksia-ipsoc_20260919032538237
+
+#### 반도체 공정/설비 데이터분석: 공정 평가 및 최적화 (feat. Excel) (마감일 미정)
+- 주최: 부트텐트 반도체·디스플레이 (내일도렛유인 과정)
+- 모집기간: 확인필요
+- 모집대상: 확인필요
+- 설명: 엑셀을 활용한 반도체 공정/설비 데이터 분석 및 공정 평가·최적화 실습 교육
+- 링크: https://boottent.com/camps/letuinedu-scexcel_20251001113129
+
+#### AI 반도체: CPU와 AI가속기 설계 실습 (마감일 미정)
+- 주최: 코멘토(Comento)
+- 모집기간: 확인필요
+- 모집대상: 확인필요
+- 설명: AI 반도체 입문자를 위한 CPU 설계부터 AI 가속기 설계까지 실습 과정
+- 링크: https://boottent.com/camps/comento-aisemiconductor_20251209164942
+
+#### 2026 반도체설계 캠퍼스 시즌 3: 반도체 기초 집중 특강 (마감일 미정)
+- 주최: 한국반도체공학회(THEISE)
+- 모집기간: 확인필요
+- 모집대상: 대학(원)생 전반 (확인필요)
+- 설명: 학부생 대상 반도체 설계·소자·공정 기초 온라인 집중 특강 시리즈
+- 링크: https://www.theise.org/?kboard_id=20&mod=document&uid=786
+
+#### AI를 활용한 반도체 공정 장비 데이터 분석 전문가 양성과정 (마감일 미정)
+- 주최: 더인에듀(Thein) / AI+X(융합) 아카데미
+- 모집기간: 확인필요
+- 모집대상: 취업준비생 대상 공고(교육비 무료, 인턴십 연계), 재학생 해당여부 확인필요
+- 설명: AI로 반도체 공정·장비 데이터를 분석하는 전문가 양성, 인턴십 연계 과정
+- 링크: https://boottent.com/camps/thein-semicon_20260929170931637
+
+#### [산업체 재직자] 반도체 12인치 ArF-immersion Scanner Lithography 용 응용소재 특성의 이해 (마감일 미정)
+- 주최: 나노종합기술원(NNFC)
+- 모집기간: 2026-12-10 ~ 2026-12-12
+- 모집대상: 산업체 재직자
+- 설명: 산업체 재직자 대상 12인치 ArF-immersion 리소그래피 응용소재 교육(12/10~12/12)
+- 링크: https://www.nnfc.re.kr/prog/bbsArticle/BBSMSTR_000000000001/view.do?nttId=B000000005242Yg3cR4
+
+#### 2027년 반도체 분야 취업준비생 모집 (기숙사·식사 무료제공) (마감일 미정)
+- 주최: 확인필요
+- 모집기간: 확인필요
+- 모집대상: 확인필요
+- 설명: 반도체 취업연계 교육생 모집, 기숙사·식사 무료 제공
+- 링크: https://linkareer.com/activity/356734
 
 ## 지원사업 (2건)
 
-#### 2026년 반도체융합전공 역량강화 지원 프로그램 (D-28)
+#### 2026년 반도체융합전공 역량강화 지원 프로그램 (D-27)
 - 주최: 전남대학교 반도체특성화대학사업단
 - 모집기간: 2026-04-15 ~ 2026-12-31
 - 모집대상: 전남대 반도체융합전공 재학생
@@ -139,7 +139,7 @@
 - 링크: https://www.superookie.com/activities/632967268b129f28150fb4fc
 
 ---
-institution_rotation_index: 3 (POSTECH 반도체, GIST 반도체공학, DGIST 반도체, 한국공학대 SETEC 반도체기술장비교육센터, 차세대반도체 혁신융합대학 사업단, 텍사스인스트루먼트(TI) 인턴십, SEMI SEMIgizer 서포터즈)
+institution_rotation_index: 4 (삼성전자 DS부문 대학생 인턴, SK하이닉스 Hy-Po, LG이노텍 반도체, DB하이텍 채용, 삼성전자 샤이닝스타 서포터즈, SK하이닉스 Hy-Five 청년프로그램, Applied Materials Reals 서포터즈, Tokyo Electron Korea TEL mate 서포터즈)
 
 ## 성균관대 공지사항
 
@@ -163,6 +163,11 @@ institution_rotation_index: 3 (POSTECH 반도체, GIST 반도체공학, DGIST �
 
 ### 성균관대 종합공지 (skku.edu) - 최근 15건
 
+- [[채용/모집] 성균관대학교 소프트웨어융합대학장 비서 채용(~12/08(화) 15시)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-03
+- [[채용/모집] 성균관대학교(자연과학캠퍼스) 피지컬AI사업단 행정직원 채용공고](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-03
+- [[실감미디어공학과] 보고서 작성 지원 근로장학생 모집 (지원마감:~12/7)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-03
+- [2027년도 농협장학관 생활생 모집 공고](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-03
+- [[인공지능혁신융합대학사업단] 서울과학기술대학교 동계 인공지능 SCI 부트캠프 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-03
 - [[장학] 2027년도 엔젤루트장학회 일본 어학연수 장학생 모집 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-02
 - [[채용/모집] 2026년 MG희망나눔 사회연대경제조직 육성지원사업 청년 금융교육 참여자 모집 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-02
 - [[채용/모집][국정전문대학원] 4단계 BK21 교육연구단 박사후 연구원 채용 공고](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-01
@@ -173,8 +178,3 @@ institution_rotation_index: 3 (POSTECH 반도체, GIST 반도체공학, DGIST �
 - [[채용/모집] 성균관대학교 2027 신규 국내 특허협약사무소 모집 공고(~11/30 오후 4시)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
 - [삼성SDI-SKKU 이차전지산학협력연구센터 행정직원 모집(~11/20)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
 - [성균관대학교 배터리학과 행정직원 모집(~11/20)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
-- [성균융합원행정실 자체계약직원 채용 공고](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
-- [(사)한국건설교통신기술협회 "미래 건설교통신기술인" 장학생 선발 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
-- [SKKU UNITE 프리 텍스코어 참가자 모집(11/28~29)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
-- [제28차 대학교육혁신 워크숍 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
-- [[채용/모집] 자연과학대학 행정조교 채용 (~11/26(목))](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-13
