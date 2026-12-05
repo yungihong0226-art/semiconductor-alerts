@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026학년도 2학기 자연과학기반영역(BSM) 공동시험(중간) 일정 및 장소 안내 [자연과학캠퍼스]",
-    "site": "skku",
-    "title": "2026학년도 2학기 자연과학기반영역(BSM) 공동시험(중간) 일정 및 장소 안내 [자연과학캠퍼스]",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-02",
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026학년도 2학기 인성함양 실천프로그램 흥인, 돈의, 숭례, 홍지 온라인 시행",
-    "site": "skku",
-    "title": "2026학년도 2학기 인성함양 실천프로그램 흥인, 돈의, 숭례, 홍지 온라인 시행",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-02",
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#하나금융나눔재단 국내 하나장학생 모집 안내 (~2026.10.6(화) 09:00까지)",
     "site": "skku",
     "title": "하나금융나눔재단 국내 하나장학생 모집 안내 (~2026.10.6(화) 09:00까지)",
@@ -4497,6 +4479,24 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-03",
     "first_seen": "2026-12-04",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#청년기후정책연구그룹(GBSI) 2027년 신임연구원 선발(~11/20(금))",
+    "site": "skku",
+    "title": "청년기후정책연구그룹(GBSI) 2027년 신임연구원 선발(~11/20(금))",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": null,
+    "first_seen": "2026-12-05",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026학년도 제2회 연구성과 경진대회 공고",
+    "site": "skku",
+    "title": "2026학년도 제2회 연구성과 경진대회 공고",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-12-03",
+    "first_seen": "2026-12-05",
     "notified": true
   }
 ]
