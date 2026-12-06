@@ -4461,7 +4461,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-04",
     "first_seen": "2026-12-06",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 2027년 AI중심대학사업단 가치확산서포터즈(근로학생) 모집 (~12/11)",
@@ -4470,7 +4470,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-04",
     "first_seen": "2026-12-06",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 디지털교육혁신원 자체계약직원(PD 및 디자이너) 채용 공고(3차)",
@@ -4479,7 +4479,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-04",
     "first_seen": "2026-12-06",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 홍보팀 촉탁직원 채용",
@@ -4488,7 +4488,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-04",
     "first_seen": "2026-12-06",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 문과대학 유학/문과대학행정실 행정조교 모집",
@@ -4497,6 +4497,6 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-04",
     "first_seen": "2026-12-06",
-    "notified": false
+    "notified": true
   }
 ]
