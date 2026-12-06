@@ -1696,7 +1696,7 @@
     "url_verified": true,
     "id": "https://www.nnfc.re.kr/prog/bbsArticle/BBSMSTR_000000000001/view.do?nttId=B000000005242Yg3cR4",
     "first_seen": "2026-11-23",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-06",
     "status": "open"
   },
   {
@@ -1729,6 +1729,22 @@
     "last_checked": "2026-12-05",
     "status": "open",
     "source_query_group": "institution",
+    "url_verified": true
+  },
+  {
+    "id": "https://www.superookie.com/activities/6af26fc3cefb7d45c95bb5a3",
+    "title": "반도체패키지 설계 및 CAE 해석 엔지니어링 스쿨 2기",
+    "organizer": "앤시스코리아(Ansys Korea)",
+    "category": "교육",
+    "description": "반도체 패키지 설계·CAE 해석 전문인력을 기르는 6개월 국비지원 실무교육과정 모집",
+    "target": "전문학사 이상 학위 소지자(졸업예정자 포함), 6개월 풀타임 몰입교육 가능자, 국민내일배움카드 발급 가능자 (재학생 지원 가능 여부 확인필요)",
+    "url": "https://www.superookie.com/activities/6af26fc3cefb7d45c95bb5a3",
+    "period": "2026-12-30 ~ 2027-07-02",
+    "deadline": "2026-12-29",
+    "first_seen": "2026-12-06",
+    "last_checked": "2026-12-06",
+    "status": "open",
+    "source_query_group": "aggregator",
     "url_verified": true
   }
 ]

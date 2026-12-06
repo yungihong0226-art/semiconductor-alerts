@@ -1,50 +1,5 @@
 [
   {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#하나금융나눔재단 국내 하나장학생 모집 안내 (~2026.10.6(화) 09:00까지)",
-    "site": "skku",
-    "title": "하나금융나눔재단 국내 하나장학생 모집 안내 (~2026.10.6(화) 09:00까지)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-02",
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[앵커사업단] 2026 랜선으로 만나는 릴레이 글로벌 취·창업 톡톡톡(talk) 특강 신청",
-    "site": "skku",
-    "title": "[앵커사업단] 2026 랜선으로 만나는 릴레이 글로벌 취·창업 톡톡톡(talk) 특강 신청",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026학년도 2학기 교내 성균가족 장학금 안내",
-    "site": "skku",
-    "title": "2026학년도 2학기 교내 성균가족 장학금 안내",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026학년도 2학기 교내 국가유공자(자녀) 장학금 안내",
-    "site": "skku",
-    "title": "2026학년도 2학기 교내 국가유공자(자녀) 장학금 안내",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026학년도 2학기 교내 학생성공-투게더장학금 안내",
-    "site": "skku",
-    "title": "2026학년도 2학기 교내 학생성공-투게더장학금 안내",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026학년도 2학기 일반대학원 가계곤란장학금 '명현 장학금'",
     "site": "skku",
     "title": "2026학년도 2학기 일반대학원 가계곤란장학금 '명현 장학금'",
@@ -4498,5 +4453,50 @@
     "posted_date": "2026-12-03",
     "first_seen": "2026-12-05",
     "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] [재공지] 사회과학/예술대학행정실 행정조교 모집 (~12.7.(월) 16:00까지)",
+    "site": "skku",
+    "title": "[채용/모집] [재공지] 사회과학/예술대학행정실 행정조교 모집 (~12.7.(월) 16:00까지)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-12-04",
+    "first_seen": "2026-12-06",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 2027년 AI중심대학사업단 가치확산서포터즈(근로학생) 모집 (~12/11)",
+    "site": "skku",
+    "title": "[채용/모집] 2027년 AI중심대학사업단 가치확산서포터즈(근로학생) 모집 (~12/11)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-12-04",
+    "first_seen": "2026-12-06",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 디지털교육혁신원 자체계약직원(PD 및 디자이너) 채용 공고(3차)",
+    "site": "skku",
+    "title": "[채용/모집] 디지털교육혁신원 자체계약직원(PD 및 디자이너) 채용 공고(3차)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-12-04",
+    "first_seen": "2026-12-06",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 홍보팀 촉탁직원 채용",
+    "site": "skku",
+    "title": "[채용/모집] 홍보팀 촉탁직원 채용",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-12-04",
+    "first_seen": "2026-12-06",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 문과대학 유학/문과대학행정실 행정조교 모집",
+    "site": "skku",
+    "title": "[채용/모집] 문과대학 유학/문과대학행정실 행정조교 모집",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-12-04",
+    "first_seen": "2026-12-06",
+    "notified": false
   }
 ]
