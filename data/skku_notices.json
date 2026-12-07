@@ -1,50 +1,5 @@
 [
   {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026학년도 2학기 일반대학원 가계곤란장학금 '명현 장학금'",
-    "site": "skku",
-    "title": "2026학년도 2학기 일반대학원 가계곤란장학금 '명현 장학금'",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026학년도 2학기 공무원/군인/교사/군위탁생 장학금 (접수기한: 10월 23일)",
-    "site": "skku",
-    "title": "2026학년도 2학기 공무원/군인/교사/군위탁생 장학금 (접수기한: 10월 23일)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-06",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#전자전기공학부 자체계약직원 채용 공고 (~10/12(월) 12:00 마감)",
-    "site": "skku",
-    "title": "전자전기공학부 자체계약직원 채용 공고 (~10/12(월) 12:00 마감)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-06",
-    "first_seen": "2026-10-07",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026 공학페스티벌 공대생 심사위원단 모집 (~10/21(수))",
-    "site": "skku",
-    "title": "2026 공학페스티벌 공대생 심사위원단 모집 (~10/21(수))",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-06",
-    "first_seen": "2026-10-07",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice06.do#2026학년도 벽송회장학금 장학생 선발안내 (~10/9(금) 17:00 마감)",
-    "site": "skku",
-    "title": "2026학년도 벽송회장학금 장학생 선발안내 (~10/9(금) 17:00 마감)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do",
-    "posted_date": null,
-    "first_seen": "2026-10-07",
-    "notified": true
-  },
-  {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice06.do#2027학년도 1학기 신(新)대학원우수장학금 선발 안내 (추천서 접수 9/23~10/13)",
     "site": "skku",
     "title": "2027학년도 1학기 신(新)대학원우수장학금 선발 안내 (추천서 접수 9/23~10/13)",
@@ -4497,6 +4452,51 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-04",
     "first_seen": "2026-12-06",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2027학년도 외국인 특별전형 학사과정 입시 업무 보조 단기근로 모집 공고",
+    "site": "skku",
+    "title": "2027학년도 외국인 특별전형 학사과정 입시 업무 보조 단기근로 모집 공고",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": "2026-11-16",
+    "first_seen": "2026-12-07",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/popup_notice.do?mode=download&articleNo=135466&attachNo=112633",
+    "site": "skku",
+    "title": "광진복지재단 「2026 미래도약 장학지원 사업」 안내사항",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/popup_notice.do?mode=download&articleNo=135466&attachNo=112633",
+    "posted_date": null,
+    "first_seen": "2026-12-07",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026학년도 2학기 겨울방학 운동장 사용 신청 안내",
+    "site": "skku",
+    "title": "2026학년도 2학기 겨울방학 운동장 사용 신청 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
+    "posted_date": null,
+    "first_seen": "2026-12-07",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=download&articleNo=137980&attachNo=115493",
+    "site": "skku",
+    "title": "장학금지급규정 개정 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=download&articleNo=137980&attachNo=115493",
+    "posted_date": null,
+    "first_seen": "2026-12-07",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/international/globalComm/international01.do#2027학년도 1학기 해외파견 교환학생 선발 관련 안내",
+    "site": "skku",
+    "title": "2027학년도 1학기 해외파견 교환학생 선발 관련 안내",
+    "url": "https://www.skku.edu/skku/international/globalComm/international01.do",
+    "posted_date": null,
+    "first_seen": "2026-12-07",
     "notified": true
   }
 ]
