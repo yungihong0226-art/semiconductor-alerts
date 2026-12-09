@@ -1,6 +1,6 @@
 # 반도체 공모전/교육/지원사업/인턴십/서포터즈 & 성균관대 공지사항
 
-마지막 업데이트: 2026-12-08 09:05 KST
+마지막 업데이트: 2026-12-09 09:03 KST
 
 전체 진행중: 20건 (교육 17건, 지원사업 2건, 서포터즈 1건)
 
@@ -8,21 +8,21 @@
 
 ## 교육 (17건)
 
-#### 온디바이스 AI 반도체 설계 전문가 양성과정 교육생 모집 (D-13)
+#### 온디바이스 AI 반도체 설계 전문가 양성과정 교육생 모집 (D-12)
 - 주최: 대한상공회의소 경기인력개발원
 - 모집기간: 2026-12-09 ~ 2027-06-29
 - 모집대상: 전자·전기·정보통신·컴퓨터 등 공학계열 전공자(비전공자는 상담 후 가능, 재학생 여부 확인필요)
 - 설명: 전자전기정보통신 공학계열 대상 940시간 국비지원 온디바이스 AI 반도체설계 교육과정
 - 링크: https://cse.snu.ac.kr/ko/community/notice/25929
 
-#### 반도체패키지 설계 및 CAE 해석 엔지니어링 스쿨 2기 (D-21)
+#### 반도체패키지 설계 및 CAE 해석 엔지니어링 스쿨 2기 (D-20)
 - 주최: 앤시스코리아(Ansys Korea)
 - 모집기간: 2026-12-30 ~ 2027-07-02
 - 모집대상: 전문학사 이상 학위 소지자(졸업예정자 포함), 6개월 풀타임 몰입교육 가능자, 국민내일배움카드 발급 가능자 (재학생 지원 가능 여부 확인필요)
 - 설명: 반도체 패키지 설계·CAE 해석 전문인력을 기르는 6개월 국비지원 실무교육과정 모집
 - 링크: https://www.superookie.com/activities/6af26fc3cefb7d45c95bb5a3
 
-#### 전북대학교 전력반도체 커스터마이징 과정 (재직자 대상) (D-113)
+#### 전북대학교 전력반도체 커스터마이징 과정 (재직자 대상) (D-112)
 - 주최: 한국반도체산업협회(KSIA) 반도체인프라활용현장인력양성사업 - 전북대학교
 - 모집기간: 2026-08-26 ~ 2027-03-31
 - 모집대상: 반도체 산업 재직자 (인원제한 없음)
@@ -129,7 +129,7 @@
 
 ## 지원사업 (2건)
 
-#### 2026년 반도체융합전공 역량강화 지원 프로그램 (D-23)
+#### 2026년 반도체융합전공 역량강화 지원 프로그램 (D-22)
 - 주최: 전남대학교 반도체특성화대학사업단
 - 모집기간: 2026-04-15 ~ 2026-12-31
 - 모집대상: 전남대 반도체융합전공 재학생
@@ -152,7 +152,7 @@
 - 설명: 반도체기업 탐방·현직자 인터뷰 등 콘텐츠를 기획하는 대학생 기자단(3기) 모집
 - 링크: https://www.superookie.com/activities/632967268b129f28150fb4fc
 
-하단: institution_rotation_index = 3 (POSTECH 반도체, GIST 반도체공학, DGIST 반도체, 한국공학대 SETEC 반도체기술장비교육센터, 차세대반도체 혁신융합대학 사업단, Texas Instruments 인턴십, SEMI SEMIgizer 서포터즈)
+하단: institution_rotation_index = 4 (삼성전자 DS부문 대학생 인턴, SK하이닉스 Hy-Po, LG이노텍 반도체, DB하이텍 채용, 삼성전자 샤이닝스타 서포터즈, SK하이닉스 Hy-Five 청년프로그램, Applied Materials Reals 서포터즈, Tokyo Electron Korea TEL mate 서포터즈)
 
 ---
 
@@ -162,34 +162,34 @@
 
 - [2026학년도 동계 전자전기공학부 우수학부생 해외연수 프로그램 신청 안내](https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229533) — 2026-12-07
 - [[한국공학대학교] GUIP 반도체 플라즈마 기초 교육 모집 안내(~12/18)](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138885&itemId=94A640C5E865C0F7338D8ED20B32442DKZPFNR) — 2026-12-04
-- [[학생성공센터 대학원] 학생성공 프로그램 수요 및 인지도 설문조사(~12/31)](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138885&itemId=4E700E3BA0B82281805E8124FBFF3829WTVUCB) — 2026-12-03
-- [제6회 양자정보세미나](https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229220) — 2026-11-30
-- [2026학년도 2학기 기말강의평가 시행 안내(11/23~12/4 23:00까지)](https://eee.skku.edu/eee/notice.do?mode=view&articleNo=228934) — 2026-11-24
-- [2026학년도 2학기 기말시험 응시 안내](https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229023) — 2026-11-25
 - [(자과캠) [현대케피코] 2027년 상반기 채용상담회 (12/9)](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138882&itemId=A1FA9B2C59F1F99225CDC87C7D95B445TLTUAT) — 날짜미정
 - [2026학년도 겨울 계절수업 졸업예정자 직권수강신청 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138880&itemId=CA23DA4352C32BC2FE8E998B858E7B97IDANYM) — 날짜미정
+- [[학생성공센터 대학원] 학생성공 프로그램 수요 및 인지도 설문조사(~12/31)](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138885&itemId=4E700E3BA0B82281805E8124FBFF3829WTVUCB) — 2026-12-03
+- [IDEC 제13기 시스템반도체설계실무인력양성 교육생 모집(2026)](https://eee.skku.edu/eee/notice.do) — 날짜미정
+- [[2026학년도 겨울계절] 학부대학 교양교과목 증원 미진행 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138880&itemId=37A0CFA8777B49559E69FA946F6C798COHDJNM) — 2026-12-01
+- [[학생성공센터 대학원] Mental Care 프로그램(멘탈 오케스트라) 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138885&itemId=BB56A0F27B0FF751005AFA64B20B5BEAAVNHWZ) — 2026-12-01
+- [제6회 양자정보세미나](https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229220) — 2026-11-30
 - [2027-1학기 인공지능학과 학부대학원연계과정 대상 진학설명회 개최 안내(12/2 수, 17:00 온라인 Zoom)](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138885&itemId=22EB39D5BE17AB10801DE93BF9352C44ZGWPDG) — 2026-11-30
 - [[학생인재개발팀] 랩스탠다드 2027 대비 PSAT 전국모의고사 1회차 무료 응시 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138886&itemId=600D09113CA99F6FC084D16AE0BFC673NRYNZJ) — 2026-11-30
+- [[취업] LG디스플레이 하반기 신입사원 채용](https://eee.skku.edu/eee/notice_job.do) — 날짜미정
+- [2027학년도 1학기 학부·대학원 연계과정(舊학석사연계과정) 신청 안내(11/30~12/11)](https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229118) — 2026-11-26
 - [[학생성공센터 대학원] 양적 연구 실무 워크숍(인공지능) 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138885&itemId=E03DBE9487509C964B328920CD82C9EBJATJVG) — 2026-11-26
 - [[학생성공센터 대학원] 양적 연구 실무 워크숍(머신러닝) 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138885&itemId=C842D9A6889E09E693893F6BBFCBA805ANTKEJ) — 2026-11-26
-- [[학생성공센터 대학원] 양적 연구 실무 워크숍(구조방정식 모델분석) 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138885&itemId=5CFCC828DB2448D1A08420EBD4502825THJXBC) — 2026-11-26
-- [[학생성공센터 대학원] 질적 연구(MAXQDA 활용법) 실무 워크숍 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138885&itemId=80D0608379CEEBFFBA38EA3266EEF4F4CNFREL) — 2026-11-26
-- [[학생성공센터 대학원] 질적 연구(범주화&테마) 실무 워크숍 안내](https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138885&itemId=A0319BF756B854D928FDF2E2106330B9SDMDTL) — 2026-11-26
 
 ### 성균관대 종합공지 (skku.edu) - 최근 15건
 
+- [2026학년도 2학기 新대학원우수장학금 선발 안내(추천서 접수: 3.24~4.8)](https://www.skku.edu/skku/mobile/notice.do?mode=view&articleNo=135729) — 날짜미정
+- [2025년도 대상문화재단 장학생 선발 (~2월 19일)](https://www.skku.edu/skku/mobile/notice.do?mode=view&articleNo=122814) — 날짜미정
+- [2025년도 (재단법인 선현) 제38회 장학생 선발안내 (~2025.7.18)](https://www.skku.edu/skku/mobile/notice.do?mode=view&articleNo=128327) — 날짜미정
+- [2025년도 제20회 (재)김희경유럽정신문화장학재단 신규장학생 선발 안내](https://www.skku.edu/skku/mobile/notice.do?mode=view&articleNo=123732) — 날짜미정
 - [Qualcomm Innovation Fellowship Korea 2026 신청 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=138102) — 날짜미정
 - [[멘토를 소개합니다] CISO(정보보호최고책임자) 권웅원 상무](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=136754) — 날짜미정
 - [[인사캠] 경영관 체력증진센터 국가근로장학생 모집(~12/24)](https://www.skku.edu/skku/mobile/notice.do?mode=view&articleNo=133274) — 날짜미정
-- [2027학년도 외국인 특별전형 학사과정 입시 업무 보조 단기근로 모집 공고](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-11-16
 - [광진복지재단 「2026 미래도약 장학지원 사업」 안내사항](https://www.skku.edu/skku/campus/skk_comm/popup_notice.do?mode=download&articleNo=135466&attachNo=112633) — 날짜미정
 - [2026학년도 2학기 겨울방학 운동장 사용 신청 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜미정
 - [장학금지급규정 개정 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=download&articleNo=137980&attachNo=115493) — 날짜미정
 - [2027학년도 1학기 해외파견 교환학생 선발 관련 안내](https://www.skku.edu/skku/international/globalComm/international01.do) — 날짜미정
+- [청년기후정책연구그룹(GBSI) 2027년 신임연구원 선발(~11/20(금))](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜미정
 - [[채용/모집] [재공지] 사회과학/예술대학행정실 행정조교 모집 (~12.7.(월) 16:00까지)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-04
 - [[채용/모집] 2027년 AI중심대학사업단 가치확산서포터즈(근로학생) 모집 (~12/11)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-04
 - [[채용/모집] 디지털교육혁신원 자체계약직원(PD 및 디자이너) 채용 공고(3차)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-04
-- [[채용/모집] 홍보팀 촉탁직원 채용](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-04
-- [[채용/모집] 문과대학 유학/문과대학행정실 행정조교 모집](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-04
-- [청년기후정책연구그룹(GBSI) 2027년 신임연구원 선발(~11/20(금))](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 날짜미정
-- [2026학년도 제2회 연구성과 경진대회 공고](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-03
