@@ -196,19 +196,21 @@
 
 ### 성균관대 종합공지 (skku.edu) — 최근 15건
 
-- [나만 몰랐던 히든 대기업·중견기업 취업성공 프로그램](https://job.skku.edu/Main/) — 2026-12-11
 - [2027 동계재직자교육 반도체산업체전문기술인을위한 차세대 AI 반도체 기술동향세미나 안내](https://www.skku.edu/skku/campus/skk_comm/notice04.do?mode=download&articleNo=142705&attachNo=119782) — 2026-12-08
-- [2027년 2월 학위취득 예정 대학원생 논문 제출 안내](https://hakbu.skku.edu/hakbu/index.do) — 2026-12-08
-- [2027년도 (재)인산장학문화재단 신규 장학생 선발 안내](https://hakbu.skku.edu/hakbu/index.do) — 2026-12-08
-- [2027년 종로청년창업센터 입주경진대회 공고 (접수마감 12/22 16:00)](https://hakbu.skku.edu/hakbu/index.do) — 2026-12-08
-- [해커스로스쿨 2028 LEET 대비 전국 모의고사 단체접수 안내](https://hakbu.skku.edu/hakbu/index.do) — 2026-12-07
-- [2026년 겨울방학 ISC 브릿지 학습프로그램(자기주도학습) 안내](https://hakbu.skku.edu/hakbu/index.do) — 2026-12-04
-- [[채용/모집] 문과대학 유학/문과대학행정실 행정조교 모집](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-04
-- [[채용/모집] 홍보팀 촉탁직원 채용](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-04
-- [[채용/모집] 디지털교육혁신원 자체계약직원(PD 및 디자이너) 채용 공고(3차)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-04
-- [[채용/모집] 2027년 AI중심대학사업단 가치확산서포터즈(근로학생) 모집 (~12/11)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-04
-- [[채용/모집] [재공지] 사회과학/예술대학행정실 행정조교 모집 (~12.7.(월) 16:00까지)](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-04
-- [2026학년도 제2회 연구성과 경진대회 공고](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-03
-- [[인공지능혁신융합대학사업단] 서울과학기술대학교 동계 인공지능 SCI 부트캠프 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-03
-- [2027년도 농협장학관 생활생 모집 공고](https://www.skku.edu/skku/campus/skk_comm/notice01.do) — 2026-12-03
+- [[생활][기숙사] 2026학년도 겨울방학 기숙사 입사생 모집 안내(명륜학사/봉룡학사)](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141767) — 2026-11-11
+- [2027년도 유하푸른장학재단 10기 장학생 선발 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141782) — 2026-11-11
+- [[동아시아미래가치연구소] 2026 성균 생명학 CLASS 「엔트로피와 생명」 안내 (2026.11.19)](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141789) — 2026-11-11
+- [[채용] 인재교육원행정실(자연과학캠퍼스) 촉탁직원 채용](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141790) — 2026-11-11
+- [[채용] 동아시아학술원 존경각 촉탁직원 채용 공고](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141791) — 2026-11-11
+- [탄소중립연구소 행정인력 모집 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141794) — 2026-11-11
+- [[학사][채용모집] 성균관대 문과대학 비교문화협동과정 연계전공 행정조교 모집](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141802) — 2026-11-11
+- [[행사][공학교육혁신센터] 2026 공학페스티벌「청년뉴턴(NEW:TURN) 2026」개최 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141803) — 2026-11-11
+- [2026학년도 제16회 성균토론대회 개최 안내(접수마감: 11월 27일)](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141717) — 2026-11-10
+- [법학전문대학원 글로벌 커머셜 공개과정 운영 조교 모집](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141722) — 2026-11-10
+- [AI응용공학과(일반대학원) 2027학년도 전기 수시 1차 대학원 신입생 모집](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141723) — 2026-11-10
+- [[HUSS] 사회문제 해결 창업 프로젝트: 2026-2027 EF 헐트프라이즈(EF Hult Prize) 성균관대학교 도전팀 1차 모집 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141726) — 2026-11-10
+- [성균관대 정보통신대학 학사행정업무 담당 행정직원 모집[~11/17(화)]](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141749) — 2026-11-10
+- [2027 SKKU Global Creators (SGC) Recruitment Announcement](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141646) — 2026-11-06
+
+> ⚠️ 참고: 과거 일부 실행에서 개별 URL을 찾지 못해 목록/홈페이지 URL(예: hakbu.skku.edu/hakbu/index.do, job.skku.edu/Main/, 파라미터 없는 notice01.do)로 저장된 항목이 데이터에 남아있어 위 목록에서는 제외했습니다. 해당 레코드들은 추후 정리가 필요합니다.
 
