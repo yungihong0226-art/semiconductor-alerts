@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140410",
-    "site": "skku",
-    "title": "성균관대학교 사범대학 학부대학/사범대학행정실 행정조교 모집(~10/14까지)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140410",
-    "posted_date": "2026-10-07",
-    "first_seen": "2026-10-09",
-    "notified": true
-  },
-  {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140401",
     "site": "skku",
     "title": "성균관대학교 공과대학 행정조교 채용(~2026.10.13.(화) 오전 11시)",
@@ -4497,6 +4488,15 @@
     "url": "https://hakbu.skku.edu/hakbu/index.do",
     "posted_date": "2026-12-08",
     "first_seen": "2026-12-11",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice04.do?mode=download&articleNo=142705&attachNo=119782",
+    "site": "skku",
+    "title": "2027 동계재직자교육 반도체산업체전문기술인을위한 차세대 AI 반도체 기술동향세미나 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice04.do?mode=download&articleNo=142705&attachNo=119782",
+    "posted_date": "2026-12-08",
+    "first_seen": "2026-12-12",
     "notified": true
   }
 ]
