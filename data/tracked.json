@@ -357,7 +357,7 @@
     "deadline": "2026-12-31",
     "source_query_group": "institution",
     "first_seen": "2026-09-02",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "url_verified": true
   },
@@ -1038,7 +1038,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-15",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "institution",
     "url_fix_attempts": 2,
@@ -1119,7 +1119,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-20",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "roundup",
     "url_verified": true
@@ -1135,7 +1135,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-21",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "general",
     "url_verified": true
@@ -1151,7 +1151,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-23",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "school",
     "url_verified": true
@@ -1167,7 +1167,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-23",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "school",
     "url_verified": true
@@ -1183,7 +1183,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1199,7 +1199,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1215,7 +1215,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1231,7 +1231,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1263,7 +1263,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1279,7 +1279,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1295,7 +1295,7 @@
     "deadline": null,
     "id": "https://www.theise.org/?kboard_id=20&mod=document&uid=786",
     "first_seen": "2026-09-25",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "institution",
     "url_verified": true
@@ -1343,7 +1343,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-10-01",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1680,7 +1680,7 @@
     "url_verified": true,
     "id": "https://infra.ksia.or.kr/user/Wo/WoUser0101V.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0039&TOP_MENU_CODE=MENU0040&WO_SEQ=153",
     "first_seen": "2026-11-23",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open"
   },
   {
@@ -1710,7 +1710,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-11-26",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "general",
     "url_verified": true
@@ -1726,7 +1726,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-12-03",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "institution",
     "url_verified": true
@@ -1742,7 +1742,7 @@
     "period": "2026-12-30 ~ 2027-07-02",
     "deadline": "2026-12-29",
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1758,7 +1758,7 @@
     "period": "2026-12-09 ~ 2027-06-29",
     "deadline": "2026-12-21",
     "first_seen": "2026-12-07",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "general",
     "url_verified": true
@@ -1774,9 +1774,41 @@
     "period": "2026-12-08 ~ 2027-01-04",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-12",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "status": "open",
     "source_query_group": "aggregator",
+    "url_verified": true
+  },
+  {
+    "id": "https://www.hknu.ac.kr/bbs/kor/597/100504/artclView.do",
+    "title": "반도체 제조공정 실무 엔지니어 양성과정(17기)/반도체 장비 및 공정실무 엔지니어 과정(8기) 교육생 모집",
+    "organizer": "한경국립대학교 산학협력단 (더인에듀 강남센터 위탁)",
+    "category": "교육",
+    "description": "반도체 제조공정·장비실무 국비지원 엔지니어 양성과정 교육생 모집",
+    "target": "반도체기업 취업 희망 청년구직자(국민내일배움카드 발급 필요, 재학/휴학 여부 확인필요)",
+    "url": "https://www.hknu.ac.kr/bbs/kor/597/100504/artclView.do",
+    "period": "~ 2026-12-23 (조기마감 가능)",
+    "deadline": "2026-12-23",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "status": "open",
+    "source_query_group": "general",
+    "url_verified": true
+  },
+  {
+    "id": "https://www.all-con.co.kr/view/contest/546078",
+    "title": "[성균관대] 온디바이스AI·임베디드AI 전액무료 부트캠프",
+    "organizer": "성균관대학교 AI CAMPUS",
+    "category": "교육",
+    "description": "온디바이스·임베디드 AI 분야 국비지원 전액무료 실무 부트캠프",
+    "target": "확인필요 (국비지원 취업교육, 재학생 해당 여부 확인필요)",
+    "url": "https://www.all-con.co.kr/view/contest/546078",
+    "period": null,
+    "deadline": null,
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "status": "open",
+    "source_query_group": "school",
     "url_verified": true
   }
 ]
