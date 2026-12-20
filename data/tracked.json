@@ -357,7 +357,7 @@
     "deadline": "2026-12-31",
     "source_query_group": "institution",
     "first_seen": "2026-09-02",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "url_verified": true
   },
@@ -1038,7 +1038,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-15",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "institution",
     "url_fix_attempts": 2,
@@ -1119,7 +1119,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-20",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "roundup",
     "url_verified": true
@@ -1135,7 +1135,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-21",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "general",
     "url_verified": true
@@ -1151,7 +1151,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-23",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "school",
     "url_verified": true
@@ -1167,7 +1167,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-23",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "school",
     "url_verified": true
@@ -1183,7 +1183,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1199,7 +1199,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1215,7 +1215,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1231,7 +1231,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1263,7 +1263,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1279,7 +1279,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-09-24",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1295,7 +1295,7 @@
     "deadline": null,
     "id": "https://www.theise.org/?kboard_id=20&mod=document&uid=786",
     "first_seen": "2026-09-25",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "institution",
     "url_verified": true
@@ -1343,7 +1343,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-10-01",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1680,7 +1680,7 @@
     "url_verified": true,
     "id": "https://infra.ksia.or.kr/user/Wo/WoUser0101V.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0039&TOP_MENU_CODE=MENU0040&WO_SEQ=153",
     "first_seen": "2026-11-23",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open"
   },
   {
@@ -1710,7 +1710,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-11-26",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "general",
     "url_verified": true
@@ -1726,7 +1726,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-12-03",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "institution",
     "url_verified": true
@@ -1742,7 +1742,7 @@
     "period": "2026-12-30 ~ 2027-07-02",
     "deadline": "2026-12-29",
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1758,7 +1758,7 @@
     "period": "2026-12-09 ~ 2027-06-29",
     "deadline": "2026-12-21",
     "first_seen": "2026-12-07",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "general",
     "url_verified": true
@@ -1774,7 +1774,7 @@
     "period": "2026-12-08 ~ 2027-01-04",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-12",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1790,7 +1790,7 @@
     "period": "~ 2026-12-23 (조기마감 가능)",
     "deadline": "2026-12-23",
     "first_seen": "2026-12-14",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "general",
     "url_verified": true
@@ -1806,7 +1806,7 @@
     "period": null,
     "deadline": null,
     "first_seen": "2026-12-14",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "school",
     "url_verified": true
@@ -1822,7 +1822,7 @@
     "period": "2026-11-02 ~ 2026-12-31",
     "deadline": "2026-12-31",
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "roundup",
     "url_verified": true
@@ -1838,7 +1838,23 @@
     "period": "2026-12-15 ~ 2027-01-05",
     "deadline": "2027-01-05",
     "first_seen": "2026-12-18",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
+    "status": "open",
+    "source_query_group": "general",
+    "url_verified": true
+  },
+  {
+    "id": "https://linkareer.com/activity/371834",
+    "title": "SK하이닉스 청년 Hy-Five 16기 인턴 모집",
+    "organizer": "SK하이닉스",
+    "category": "인턴십",
+    "description": "직무교육 후 SK하이닉스 협력사 인턴십 연계, 정규직 전환 기회 제공",
+    "target": "만 18~34세 미취업 청년(대학생/휴학생 포함 가능) - 확인필요",
+    "url": "https://linkareer.com/activity/371834",
+    "period": null,
+    "deadline": "2027-01-08",
+    "first_seen": "2026-12-20",
+    "last_checked": "2026-12-20",
     "status": "open",
     "source_query_group": "general",
     "url_verified": true
