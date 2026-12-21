@@ -1,428 +1,5 @@
 [
   {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#정보통신대학 전자전기공학부 행정직원(연구원) 모집_(~10/12(월))",
-    "site": "skku",
-    "title": "정보통신대학 전자전기공학부 행정직원(연구원) 모집_(~10/12(월))",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-11",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#[장학] 사임당장학금 신청 안내 (~10/19(금) 15:00)",
-    "site": "eee",
-    "title": "[장학] 사임당장학금 신청 안내 (~10/19(금) 15:00)",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": "2026-09-21",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225635",
-    "site": "eee",
-    "title": "[필독-전자전기공학부] 2026-2학기 졸업평가 안내",
-    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225635",
-    "posted_date": "2026-09-16",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225877",
-    "site": "eee",
-    "title": "2026-2학기 전자전기공학부 자율주행캡스톤디자인 졸업평가 일정",
-    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225877",
-    "posted_date": "2026-09-21",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225874",
-    "site": "eee",
-    "title": "2026-2학기 전자전기공학부 종합설계프로젝트 졸업평가 일정",
-    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225874",
-    "posted_date": "2026-09-21",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#2026-2학기 전자전기공학부 연구논문/작품 졸업평가 일정",
-    "site": "eee",
-    "title": "2026-2학기 전자전기공학부 연구논문/작품 졸업평가 일정",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": "2026-09-21",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#[학사] 복수·연계전공, 융합트랙 C/L 교과목 학점 인정 및 졸업 요건 안내",
-    "site": "eee",
-    "title": "[학사] 복수·연계전공, 융합트랙 C/L 교과목 학점 인정 및 졸업 요건 안내",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": "2026-09-16",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#[학사] 2026학년도 현장실습 전공적합성 확인서 제출 안내",
-    "site": "eee",
-    "title": "[학사] 2026학년도 현장실습 전공적합성 확인서 제출 안내",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": "2026-09-16",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#[장학] 2026년 하반기 현대모비스-성균관대학교 미래모빌리티 채용연계 트랙 장학생 모집 (No.337)",
-    "site": "eee",
-    "title": "[장학] 2026년 하반기 현대모비스-성균관대학교 미래모빌리티 채용연계 트랙 장학생 모집 (No.337)",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": null,
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#[장학] (필독) 장학금 추천서 작성 및 날인 요청 절차 안내",
-    "site": "eee",
-    "title": "[장학] (필독) 장학금 추천서 작성 및 날인 요청 절차 안내",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": null,
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#『2027 경기도 대학생 자율주행 경진대회』 공고 및 신청 안내 (~10/5 17시)",
-    "site": "eee",
-    "title": "『2027 경기도 대학생 자율주행 경진대회』 공고 및 신청 안내 (~10/5 17시)",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": "2026-09-23",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_total.do#[취업][학생인재개발팀/대학일자리플러스센터](자과캠) 한화솔루션 케미칼부문 2026년 채용 설명회",
-    "site": "eee",
-    "title": "[취업][학생인재개발팀/대학일자리플러스센터](자과캠) 한화솔루션 케미칼부문 2026년 채용 설명회",
-    "url": "https://eee.skku.edu/eee/notice_total.do",
-    "posted_date": "2026-09-22",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_total.do#2026 한국투자증권 CEO 채용설명회",
-    "site": "eee",
-    "title": "2026 한국투자증권 CEO 채용설명회",
-    "url": "https://eee.skku.edu/eee/notice_total.do",
-    "posted_date": "2026-09-16",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_job.do#한화에너지 채용 공고",
-    "site": "eee",
-    "title": "한화에너지 채용 공고",
-    "url": "https://eee.skku.edu/eee/notice_job.do",
-    "posted_date": "2026-09-02",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_job.do#현대HD 건설기계 채용설명회 안내",
-    "site": "eee",
-    "title": "현대HD 건설기계 채용설명회 안내",
-    "url": "https://eee.skku.edu/eee/notice_job.do",
-    "posted_date": "2026-09-16",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_job.do#KT&G 2026년 하반기 신입/경력 공채 (서류마감 8/26)",
-    "site": "eee",
-    "title": "KT&G 2026년 하반기 신입/경력 공채 (서류마감 8/26)",
-    "url": "https://eee.skku.edu/eee/notice_job.do",
-    "posted_date": null,
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_total.do#지역인재 공무직 채용시험 변경 공지 (No.3005)",
-    "site": "eee",
-    "title": "지역인재 공무직 채용시험 변경 공지 (No.3005)",
-    "url": "https://eee.skku.edu/eee/notice_total.do",
-    "posted_date": "2026-09-30",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_total.do#하반기 AI 취업 지원 서비스(NAIM) 안내",
-    "site": "eee",
-    "title": "하반기 AI 취업 지원 서비스(NAIM) 안내",
-    "url": "https://eee.skku.edu/eee/notice_total.do",
-    "posted_date": "2026-09-29",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_total.do#학생성공센터 교수멘토링 프로그램 안내",
-    "site": "eee",
-    "title": "학생성공센터 교수멘토링 프로그램 안내",
-    "url": "https://eee.skku.edu/eee/notice_total.do",
-    "posted_date": "2026-09-30",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_total.do#2026학년도 2학기 대학원 한마당 안내",
-    "site": "eee",
-    "title": "2026학년도 2학기 대학원 한마당 안내",
-    "url": "https://eee.skku.edu/eee/notice_total.do",
-    "posted_date": "2026-09-29",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집][인공지능혁신융합대학사업단] 2026년 10월 전문가 특강 안내",
-    "site": "skku",
-    "title": "[채용/모집][인공지능혁신융합대학사업단] 2026년 10월 전문가 특강 안내",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집][성균관대학교 청정에너지ICT연구소] 이공계열 박사후연구원 모집(2명 이상)",
-    "site": "skku",
-    "title": "[채용/모집][성균관대학교 청정에너지ICT연구소] 이공계열 박사후연구원 모집(2명 이상)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-10",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집][성균관대학교 청정에너지ICT연구소] 이공계열 석사졸업이상 연구원 모집(1명)",
-    "site": "skku",
-    "title": "[채용/모집][성균관대학교 청정에너지ICT연구소] 이공계열 석사졸업이상 연구원 모집(1명)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-10",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026 하반기 교직원(정규직) 신규채용 서류전형 결과 및 필기전형 안내",
-    "site": "skku",
-    "title": "2026 하반기 교직원(정규직) 신규채용 서류전형 결과 및 필기전형 안내",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-06",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026 구름톤 아레나 참가자 모집 안내",
-    "site": "skku",
-    "title": "2026 구름톤 아레나 참가자 모집 안내",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[입학] AI응용공학과(일반대학원) 2027학년도 전기 대학원 신입생 모집",
-    "site": "skku",
-    "title": "[입학] AI응용공학과(일반대학원) 2027학년도 전기 대학원 신입생 모집",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-07",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[행사/세미나] 스웨덴 왕립과학한림원 원장 특별 강연 안내 (10/30(금) 14:00)",
-    "site": "skku",
-    "title": "[행사/세미나] 스웨덴 왕립과학한림원 원장 특별 강연 안내 (10/30(금) 14:00)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-07",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[행사/세미나] 2026 미래형자동차 인재페스티벌(미래차 부트캠프 라운드업 연계) 개최 및 사전 신청안내 (~10/11)",
-    "site": "skku",
-    "title": "[행사/세미나] 2026 미래형자동차 인재페스티벌(미래차 부트캠프 라운드업 연계) 개최 및 사전 신청안내 (~10/11)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-07",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#풀브라이트 미국유학/연구 장학금 설명회 안내 (11/6(금) 14:00, 건국대)",
-    "site": "skku",
-    "title": "풀브라이트 미국유학/연구 장학금 설명회 안내 (11/6(금) 14:00, 건국대)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-08",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[교수학습혁신센터] 제2회 AI in Higher Education 컨퍼런스 참여 안내",
-    "site": "skku",
-    "title": "[교수학습혁신센터] 제2회 AI in Higher Education 컨퍼런스 참여 안내",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026 SKKU 프리 텍스코어(10/13~14) 참가자 모집 (라마다 호텔 수원, 총상금 350만원)",
-    "site": "skku",
-    "title": "2026 SKKU 프리 텍스코어(10/13~14) 참가자 모집 (라마다 호텔 수원, 총상금 350만원)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-08",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#학생성공센터행정실 촉탁직원 채용 공고",
-    "site": "skku",
-    "title": "학생성공센터행정실 촉탁직원 채용 공고",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-06",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#학생인재개발팀 자체계약직 채용 공고",
-    "site": "skku",
-    "title": "학생인재개발팀 자체계약직 채용 공고",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-06",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#문화예술미디어융합원 계약직 연구원 채용 공고",
-    "site": "skku",
-    "title": "문화예술미디어융합원 계약직 연구원 채용 공고",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-08",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#BK21 대학원혁신센터 행정직원 채용 공고",
-    "site": "skku",
-    "title": "BK21 대학원혁신센터 행정직원 채용 공고",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-08",
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#정보통신대학 전자전기공학부 행정직원(연구원) 모집 (마감 10/12)",
-    "site": "skku",
-    "title": "정보통신대학 전자전기공학부 행정직원(연구원) 모집 (마감 10/12)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#인공지능 플러스 K건설인프라 레질리언스 연구센터(ERC) 행정직원 모집 (마감 10/13)",
-    "site": "skku",
-    "title": "인공지능 플러스 K건설인프라 레질리언스 연구센터(ERC) 행정직원 모집 (마감 10/13)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#교육대학원 행정보조원 모집 (마감 10/14)",
-    "site": "skku",
-    "title": "교육대학원 행정보조원 모집 (마감 10/14)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-12",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#[학사] 2026학년도 2학기 공학교육인증(ABEEK) 이수포기 신청",
-    "site": "eee",
-    "title": "[학사] 2026학년도 2학기 공학교육인증(ABEEK) 이수포기 신청",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": "2026-10-12",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#[학사] 2026학년도 2학기 편입생/복수전공자 공학교육인증(ABEEK) 이수 신청",
-    "site": "eee",
-    "title": "[학사] 2026학년도 2학기 편입생/복수전공자 공학교육인증(ABEEK) 이수 신청",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": "2026-10-12",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#[학사] 2026-2학기 연구논문/작품 졸업평가 일정",
-    "site": "eee",
-    "title": "[학사] 2026-2학기 연구논문/작품 졸업평가 일정",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": "2026-09-21",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#[장학] 전자전기공학부 사임당장학금 신청 (~10/19(금) 15:00)",
-    "site": "eee",
-    "title": "[장학] 전자전기공학부 사임당장학금 신청 (~10/19(금) 15:00)",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": "2026-09-21",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#[취업] 현대모비스 미래모빌리티 채용연계 트랙 장학생 모집 (2026년 하반기)",
-    "site": "eee",
-    "title": "[취업] 현대모비스 미래모빌리티 채용연계 트랙 장학생 모집 (2026년 하반기)",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": null,
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do#[학사] 복수·연계전공,융합트랙 C/L 교과목 학점 인정 및 졸업 요건 안내",
-    "site": "eee",
-    "title": "[학사] 복수·연계전공,융합트랙 C/L 교과목 학점 인정 및 졸업 요건 안내",
-    "url": "https://eee.skku.edu/eee/notice.do",
-    "posted_date": "2026-09-16",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_job.do#[취업][현대모비스] 26년 하반기 신입 채용 (~9/10(금) 11:00)",
-    "site": "eee",
-    "title": "[취업][현대모비스] 26년 하반기 신입 채용 (~9/10(금) 11:00)",
-    "url": "https://eee.skku.edu/eee/notice_job.do",
-    "posted_date": null,
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_job.do#[취업][한화에너지] 2026 하반기 신입사원 공개채용 (~9/21(월))",
-    "site": "eee",
-    "title": "[취업][한화에너지] 2026 하반기 신입사원 공개채용 (~9/21(월))",
-    "url": "https://eee.skku.edu/eee/notice_job.do",
-    "posted_date": "2026-09-02",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_job.do#[취업] [학생인재개발팀/대학일자리플러스센터] (자과캠) [한화솔루션 케미칼부문] 2026년 채용 설명회",
-    "site": "eee",
-    "title": "[취업] [학생인재개발팀/대학일자리플러스센터] (자과캠) [한화솔루션 케미칼부문] 2026년 채용 설명회",
-    "url": "https://eee.skku.edu/eee/notice_job.do",
-    "posted_date": "2026-09-22",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
     "id": "https://eee.skku.edu/eee/notice_job.do#[취업] [학생인재개발팀/대학일자리플러스센터] 2026 한국투자증권 CEO 채용설명회",
     "site": "eee",
     "title": "[취업] [학생인재개발팀/대학일자리플러스센터] 2026 한국투자증권 CEO 채용설명회",
@@ -4498,5 +4075,428 @@
     "posted_date": "2026-12-18",
     "first_seen": "2026-12-21",
     "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229761",
+    "site": "eee",
+    "title": "학부 명칭변경에 따른 소속 변경·잔류 신청 안내",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229761",
+    "posted_date": "2026-12-14",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229969",
+    "site": "eee",
+    "title": "2026 제7회 양자정보세미나 개최 안내",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229969",
+    "posted_date": "2026-12-16",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229917",
+    "site": "eee",
+    "title": "현대자동차 2026 배터리 기술인력 채용(~12/23(수) 17시까지)",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229917",
+    "posted_date": "2026-12-15",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice_job.do?mode=view&articleNo=225553",
+    "site": "eee",
+    "title": "[한화오션] 2026 하반기 한화오션 신입사원 채용 (~9/30 23시 59분까지)",
+    "url": "https://eee.skku.edu/eee/notice_job.do?mode=view&articleNo=225553",
+    "posted_date": "2026-09-15",
+    "first_seen": "2026-12-21",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice_job.do?mode=view&articleNo=225090",
+    "site": "eee",
+    "title": "[두산에너빌리티] 2026 두산에너빌리티 신입사원 채용",
+    "url": "https://eee.skku.edu/eee/notice_job.do?mode=view&articleNo=225090",
+    "posted_date": "2026-09-08",
+    "first_seen": "2026-12-21",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice_total.do#[학생인재개발팀/대학일자리플러스센터] (인사캠) 삼성생명 캠퍼스 직무상담회",
+    "site": "eee",
+    "title": "[학생인재개발팀/대학일자리플러스센터] (인사캠) 삼성생명 캠퍼스 직무상담회",
+    "url": "https://eee.skku.edu/eee/notice_total.do#[학생인재개발팀/대학일자리플러스센터] (인사캠) 삼성생명 캠퍼스 직무상담회",
+    "posted_date": "2026-12-14",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice_total.do#[로스쿨준비반] 해커스로스쿨 2028 LEET 대비 합격 전략 설명회 안내",
+    "site": "eee",
+    "title": "[로스쿨준비반] 해커스로스쿨 2028 LEET 대비 합격 전략 설명회 안내",
+    "url": "https://eee.skku.edu/eee/notice_total.do#[로스쿨준비반] 해커스로스쿨 2028 LEET 대비 합격 전략 설명회 안내",
+    "posted_date": "2026-12-14",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice_total.do#2027년 2월 학위취득 예정 대학원생 학위논문 작성ㆍ제출 안내",
+    "site": "eee",
+    "title": "2027년 2월 학위취득 예정 대학원생 학위논문 작성ㆍ제출 안내",
+    "url": "https://eee.skku.edu/eee/notice_total.do#2027년 2월 학위취득 예정 대학원생 학위논문 작성ㆍ제출 안내",
+    "posted_date": "2026-12-08",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142998",
+    "site": "skku",
+    "title": "[스포츠재활 연구실] 만성 발목 불안정성 대상 감각-인지 기반 발목 재활운동 연구 참여자 모집",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142998",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142951",
+    "site": "skku",
+    "title": "[입학처] 2027학년도 편입학 필답시험 내부통제 단기근로 모집 (~12/21(월) 14:00)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142951",
+    "posted_date": "2026-12-18",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142947",
+    "site": "skku",
+    "title": "[전시 안내] 2026 제7회 크리에이티브 브릿지 페스티벌 개최",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142947",
+    "posted_date": "2026-12-17",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142943",
+    "site": "skku",
+    "title": "한국연구재단 KCI 등재지 『trans-』 제22권 논문 모집 (12/31모집마감)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142943",
+    "posted_date": "2026-12-17",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142932",
+    "site": "skku",
+    "title": "2027학년도 2학기 해외파견 교환학생 선발 안내(~01/07(목) 23:59)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142932",
+    "posted_date": "2026-12-17",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142904",
+    "site": "skku",
+    "title": "[서울앵커사업단] 산학공동 기술혁신자문 사업공고",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142904",
+    "posted_date": "2026-12-16",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142902",
+    "site": "skku",
+    "title": "2027년 상반기 KOTRA 해외무역관 현장실습학기제 학생 모집 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142902",
+    "posted_date": "2026-12-16",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142878",
+    "site": "skku",
+    "title": "제목: N센터_MRI_[가천대학교] fMRI 데이터 수집을 위한 연구대상자 모집",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142878",
+    "posted_date": "2026-12-15",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142852",
+    "site": "skku",
+    "title": "[인공지능혁신융합대학사업단] AICOSS 자율주행 경진대회 참가자 모집 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142852",
+    "posted_date": "2026-12-14",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142845",
+    "site": "skku",
+    "title": "Medical AI Research Scientist 모집 (SOC Laboratory · Samsung Medical Center)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142845",
+    "posted_date": "2026-12-15",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142840",
+    "site": "skku",
+    "title": "[김종웅 교수님 반도체&양자 패키징 연구실(SQPL)] 행정직원 채용 공고 (~12/23(수), 15:00)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142840",
+    "posted_date": "2026-12-15",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142828",
+    "site": "skku",
+    "title": "[인사캠] 2027년 1월 체력증진센터(경영관, 600주년기념관) 회원모집 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142828",
+    "posted_date": "2026-12-19",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142795",
+    "site": "skku",
+    "title": "[2027년 2월 졸업예정자 대상] 3품 추가 제출 기간 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142795",
+    "posted_date": "2026-12-11",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142783",
+    "site": "skku",
+    "title": "[로스쿨준비반] 2027학년도 로스쿨준비반 실원 모집 (~12/27, 일)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142783",
+    "posted_date": "2026-12-11",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142705",
+    "site": "skku",
+    "title": "차세대 AI 반도체 기술동향 세미나 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142705",
+    "posted_date": "2026-12-14",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142999",
+    "site": "skku",
+    "title": "2027년도 (재)부산진구장학생 장학생 선발 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142999",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142996",
+    "site": "skku",
+    "title": "삼성서울병원, 임상역학연구센터 인턴 모집",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142996",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142995",
+    "site": "skku",
+    "title": "2027학년도 1학기 학점취득특별시험 신청 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142995",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142895",
+    "site": "skku",
+    "title": "[세미나] 양자정보연구지원센터 2026 제7회 양자정보세미나 개최 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142895",
+    "posted_date": "2026-12-18",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142974",
+    "site": "skku",
+    "title": "[학생인재개발팀/대학일자리플러스센터] 2026 겨울방학 직무 취업역량강화 아카데미(인문사회계열)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142974",
+    "posted_date": "2026-12-18",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142970",
+    "site": "skku",
+    "title": "2027년도 (재)혜안재단 제2기 장학생 선발 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142970",
+    "posted_date": "2026-12-18",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142969",
+    "site": "skku",
+    "title": "[국제처] 2027 미국 Washington University in St. Louis (WashU) 하계 학부생 연구 인턴십(MISRIP) 참가자 모집",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142969",
+    "posted_date": "2026-12-18",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142615",
+    "site": "skku",
+    "title": "[마감] 성균관대학교 피지컬AI사업단 행정직원 채용공고",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142615",
+    "posted_date": "2026-12-18",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142950",
+    "site": "skku",
+    "title": "(학부-신입생) 2027년도 MBK장학재단 MBK장학생 선발 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142950",
+    "posted_date": "2026-12-17",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142946",
+    "site": "skku",
+    "title": "2027년 브루나이 정부초청(BDGS) 장학생 선발 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142946",
+    "posted_date": "2026-12-17",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142492",
+    "site": "skku",
+    "title": "2026학년도 2학기 3차 연구우수장학생 선발 결과 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142492",
+    "posted_date": "2026-12-17",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142703",
+    "site": "skku",
+    "title": "2027년도 (재)인산장학문화재단 신규 장학생 선발 안내(~12.17(목) 09:00까지)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142703",
+    "posted_date": "2026-12-16",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142898",
+    "site": "skku",
+    "title": "2027년도 DB김준기문화재단 \"드림리더\" 장학생 모집 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142898",
+    "posted_date": "2026-12-15",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142833",
+    "site": "skku",
+    "title": "2027년 제40기 용운장학재단 용운장학생 선발 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142833",
+    "posted_date": "2026-12-15",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142881",
+    "site": "skku",
+    "title": "2027년도 봉앤설 엘리멘탈 트랙 장학생 선발 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142881",
+    "posted_date": "2026-12-15",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142874",
+    "site": "skku",
+    "title": "2027년 백암복지재단 주거지원장학생(특화형매입임대주택 입주자) 모집안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142874",
+    "posted_date": "2026-12-15",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142595",
+    "site": "skku",
+    "title": "2026학년도 국제동계학기(WISE) 본교생 수강신청 추가 안내 (12/14 업데이트)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142595",
+    "posted_date": "2026-12-15",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140637",
+    "site": "skku",
+    "title": "2026학년도 2학기 예비군 훈련 참여 학생 출석 인정처리 안내(완료)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140637",
+    "posted_date": "2026-12-14",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142564",
+    "site": "skku",
+    "title": "2027학년도 1학기 대계열 학과진입 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142564",
+    "posted_date": "2026-12-14",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142349",
+    "site": "skku",
+    "title": "2027학년도 1학기 학부·대학원 연계과정(舊학석사연계과정) 신청 안내(~12/11, 금일 신청 마감 예정)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142349",
+    "posted_date": "2026-12-11",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140482",
+    "site": "skku",
+    "title": "[인공지능혁신융합대학사업] 2026학년도 인공지능혁신융합대학사업 겨울 계절학기 학점교류 수강 안내 (상시 업데이트)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140482",
+    "posted_date": "2026-12-10",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141781",
+    "site": "skku",
+    "title": "2026학년도 동계 학부생 연구학점제[URP 1형] 신청 안내(11/25~12/2) ( * 추가 안내)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141781",
+    "posted_date": "2026-12-02",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142508",
+    "site": "skku",
+    "title": "2026학년도 2학기 기초자연과학영역(BSM) 공동시험(기말) 일정 및 장소 안내 [자연과학캠퍼스]",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142508",
+    "posted_date": "2026-12-01",
+    "first_seen": "2026-12-21",
+    "notified": false
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142401",
+    "site": "skku",
+    "title": "AI응용공학과 학부-대학원 연계 학생 모집",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142401",
+    "posted_date": "2026-11-30",
+    "first_seen": "2026-12-21",
+    "notified": false
   }
 ]
