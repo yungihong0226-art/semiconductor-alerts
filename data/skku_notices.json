@@ -1,158 +1,5 @@
 [
   {
-    "id": "https://eee.skku.edu/eee/notice_job.do#[취업] [학생인재개발팀/대학일자리플러스센터] 2026 한국투자증권 CEO 채용설명회",
-    "site": "eee",
-    "title": "[취업] [학생인재개발팀/대학일자리플러스센터] 2026 한국투자증권 CEO 채용설명회",
-    "url": "https://eee.skku.edu/eee/notice_job.do",
-    "posted_date": "2026-09-16",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice_total.do#[통합공지] 2026학년도 대학원 한마당 안내",
-    "site": "eee",
-    "title": "[통합공지] 2026학년도 대학원 한마당 안내",
-    "url": "https://eee.skku.edu/eee/notice_total.do",
-    "posted_date": "2026-09-29",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=134992",
-    "site": "skku",
-    "title": "(재)창강재단 \"등록금장학생\" 공개모집 (신규) [성균관대학교]",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=134992",
-    "posted_date": null,
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 문화예술미디어융합원 촉탁직원(연구원) 채용 공고",
-    "site": "skku",
-    "title": "[채용/모집] 문화예술미디어융합원 촉탁직원(연구원) 채용 공고",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-08",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 청정에너지ICT연구소 이공계열 석사졸업이상 연구원 모집(1명)",
-    "site": "skku",
-    "title": "[채용/모집] 청정에너지ICT연구소 이공계열 석사졸업이상 연구원 모집(1명)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-10",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 청정에너지ICT연구소 박사후연구원 모집",
-    "site": "skku",
-    "title": "[채용/모집] 청정에너지ICT연구소 박사후연구원 모집",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-10",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#정보통신대학 전자전기공학부 행정연구원 모집 (~10/12 마감)",
-    "site": "skku",
-    "title": "정보통신대학 전자전기공학부 행정연구원 모집 (~10/12 마감)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-02",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026년 하반기 교직원 신규채용 서류전형 결과 및 필기전형 안내",
-    "site": "skku",
-    "title": "2026년 하반기 교직원 신규채용 서류전형 결과 및 필기전형 안내",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-06",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] 소프트웨어융합대학 촉탁직원 모집 (~10/19)",
-    "site": "skku",
-    "title": "[채용/모집] 소프트웨어융합대학 촉탁직원 모집 (~10/19)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[학사] 2026학년도 2학기 복수전공 이수신청 안내",
-    "site": "skku",
-    "title": "[학사] 2026학년도 2학기 복수전공 이수신청 안내",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-06",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[학사] 2026학년도 2학기 마이크로디그리(학사, 대학원) 이수·포기 신청(1차) 안내",
-    "site": "skku",
-    "title": "[학사] 2026학년도 2학기 마이크로디그리(학사, 대학원) 이수·포기 신청(1차) 안내",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-06",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#타 대학 학점교류 및 교환학생 성적인정 절차 안내(GLS)",
-    "site": "skku",
-    "title": "타 대학 학점교류 및 교환학생 성적인정 절차 안내(GLS)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": "2026-10-07",
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[대학혁신과공유센터] 바이브코딩 워크숍 참가 모집",
-    "site": "skku",
-    "title": "[대학혁신과공유센터] 바이브코딩 워크숍 참가 모집",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[인공지능혁신융합대학사업단] 구름톤 아레나 참가자 모집 (참가비 전액 지원)",
-    "site": "skku",
-    "title": "[인공지능혁신융합대학사업단] 구름톤 아레나 참가자 모집 (참가비 전액 지원)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#스웨덴 왕립과학한림원장 특별강연 안내 (10/30)",
-    "site": "skku",
-    "title": "스웨덴 왕립과학한림원장 특별강연 안내 (10/30)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#2026 스타트업 경진대회 참가 신청 연장 안내 (10/13~14)",
-    "site": "skku",
-    "title": "2026 스타트업 경진대회 참가 신청 연장 안내 (10/13~14)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#사범대학 행정조교 모집 (~10/14)",
-    "site": "skku",
-    "title": "사범대학 행정조교 모집 (~10/14)",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-13",
-    "notified": true
-  },
-  {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#Fulbright 장학 설명회 안내 (11/6)",
     "site": "skku",
     "title": "Fulbright 장학 설명회 안내 (11/6)",
@@ -4077,33 +3924,6 @@
     "notified": true
   },
   {
-    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229761",
-    "site": "eee",
-    "title": "학부 명칭변경에 따른 소속 변경·잔류 신청 안내",
-    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229761",
-    "posted_date": "2026-12-14",
-    "first_seen": "2026-12-21",
-    "notified": false
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229969",
-    "site": "eee",
-    "title": "2026 제7회 양자정보세미나 개최 안내",
-    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229969",
-    "posted_date": "2026-12-16",
-    "first_seen": "2026-12-21",
-    "notified": false
-  },
-  {
-    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229917",
-    "site": "eee",
-    "title": "현대자동차 2026 배터리 기술인력 채용(~12/23(수) 17시까지)",
-    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229917",
-    "posted_date": "2026-12-15",
-    "first_seen": "2026-12-21",
-    "notified": false
-  },
-  {
     "id": "https://eee.skku.edu/eee/notice_job.do?mode=view&articleNo=225553",
     "site": "eee",
     "title": "[한화오션] 2026 하반기 한화오션 신입사원 채용 (~9/30 23시 59분까지)",
@@ -4122,13 +3942,40 @@
     "notified": true
   },
   {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229761",
+    "site": "eee",
+    "title": "학부 명칭변경에 따른 소속 변경·잔류 신청 안내",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229761",
+    "posted_date": "2026-12-14",
+    "first_seen": "2026-12-21",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229969",
+    "site": "eee",
+    "title": "2026 제7회 양자정보세미나 개최 안내",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229969",
+    "posted_date": "2026-12-16",
+    "first_seen": "2026-12-21",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229917",
+    "site": "eee",
+    "title": "현대자동차 2026 배터리 기술인력 채용(~12/23(수) 17시까지)",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229917",
+    "posted_date": "2026-12-15",
+    "first_seen": "2026-12-21",
+    "notified": true
+  },
+  {
     "id": "https://eee.skku.edu/eee/notice_total.do#[학생인재개발팀/대학일자리플러스센터] (인사캠) 삼성생명 캠퍼스 직무상담회",
     "site": "eee",
     "title": "[학생인재개발팀/대학일자리플러스센터] (인사캠) 삼성생명 캠퍼스 직무상담회",
     "url": "https://eee.skku.edu/eee/notice_total.do#[학생인재개발팀/대학일자리플러스센터] (인사캠) 삼성생명 캠퍼스 직무상담회",
     "posted_date": "2026-12-14",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://eee.skku.edu/eee/notice_total.do#[로스쿨준비반] 해커스로스쿨 2028 LEET 대비 합격 전략 설명회 안내",
@@ -4137,7 +3984,7 @@
     "url": "https://eee.skku.edu/eee/notice_total.do#[로스쿨준비반] 해커스로스쿨 2028 LEET 대비 합격 전략 설명회 안내",
     "posted_date": "2026-12-14",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://eee.skku.edu/eee/notice_total.do#2027년 2월 학위취득 예정 대학원생 학위논문 작성ㆍ제출 안내",
@@ -4146,7 +3993,7 @@
     "url": "https://eee.skku.edu/eee/notice_total.do#2027년 2월 학위취득 예정 대학원생 학위논문 작성ㆍ제출 안내",
     "posted_date": "2026-12-08",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142998",
@@ -4155,7 +4002,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142998",
     "posted_date": "2026-12-21",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142951",
@@ -4164,7 +4011,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142951",
     "posted_date": "2026-12-18",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142947",
@@ -4173,7 +4020,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142947",
     "posted_date": "2026-12-17",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142943",
@@ -4182,7 +4029,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142943",
     "posted_date": "2026-12-17",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142932",
@@ -4191,7 +4038,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142932",
     "posted_date": "2026-12-17",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142904",
@@ -4200,7 +4047,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142904",
     "posted_date": "2026-12-16",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142902",
@@ -4209,7 +4056,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142902",
     "posted_date": "2026-12-16",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142878",
@@ -4218,7 +4065,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142878",
     "posted_date": "2026-12-15",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142852",
@@ -4227,7 +4074,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142852",
     "posted_date": "2026-12-14",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142845",
@@ -4236,7 +4083,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142845",
     "posted_date": "2026-12-15",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142840",
@@ -4245,7 +4092,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142840",
     "posted_date": "2026-12-15",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142828",
@@ -4254,7 +4101,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142828",
     "posted_date": "2026-12-19",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142795",
@@ -4263,7 +4110,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142795",
     "posted_date": "2026-12-11",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142783",
@@ -4272,7 +4119,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142783",
     "posted_date": "2026-12-11",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142705",
@@ -4281,7 +4128,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142705",
     "posted_date": "2026-12-14",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142999",
@@ -4290,7 +4137,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142999",
     "posted_date": "2026-12-21",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142996",
@@ -4299,7 +4146,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142996",
     "posted_date": "2026-12-21",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142995",
@@ -4308,7 +4155,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142995",
     "posted_date": "2026-12-21",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142895",
@@ -4317,7 +4164,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142895",
     "posted_date": "2026-12-18",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142974",
@@ -4326,7 +4173,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142974",
     "posted_date": "2026-12-18",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142970",
@@ -4335,7 +4182,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142970",
     "posted_date": "2026-12-18",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142969",
@@ -4344,7 +4191,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142969",
     "posted_date": "2026-12-18",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142615",
@@ -4353,7 +4200,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142615",
     "posted_date": "2026-12-18",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142950",
@@ -4362,7 +4209,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142950",
     "posted_date": "2026-12-17",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142946",
@@ -4371,7 +4218,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142946",
     "posted_date": "2026-12-17",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142492",
@@ -4380,7 +4227,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142492",
     "posted_date": "2026-12-17",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142703",
@@ -4389,7 +4236,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142703",
     "posted_date": "2026-12-16",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142898",
@@ -4398,7 +4245,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142898",
     "posted_date": "2026-12-15",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142833",
@@ -4407,7 +4254,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142833",
     "posted_date": "2026-12-15",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142881",
@@ -4416,7 +4263,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142881",
     "posted_date": "2026-12-15",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142874",
@@ -4425,7 +4272,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142874",
     "posted_date": "2026-12-15",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142595",
@@ -4434,7 +4281,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142595",
     "posted_date": "2026-12-15",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140637",
@@ -4443,7 +4290,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140637",
     "posted_date": "2026-12-14",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142564",
@@ -4452,7 +4299,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142564",
     "posted_date": "2026-12-14",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142349",
@@ -4461,7 +4308,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142349",
     "posted_date": "2026-12-11",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140482",
@@ -4470,7 +4317,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140482",
     "posted_date": "2026-12-10",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141781",
@@ -4479,7 +4326,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=141781",
     "posted_date": "2026-12-02",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142508",
@@ -4488,7 +4335,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142508",
     "posted_date": "2026-12-01",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142401",
@@ -4497,6 +4344,159 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142401",
     "posted_date": "2026-11-30",
     "first_seen": "2026-12-21",
-    "notified": false
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229764",
+    "site": "eee",
+    "title": "Applications to Change or Retain Departmental Affiliation Following the Department Name Change",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=229764",
+    "posted_date": "2026-12-14",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225691",
+    "site": "eee",
+    "title": "복수·연계전공,융합트랙 C/L 교과목 학점 인정 및 졸업 요건 안내",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225691",
+    "posted_date": "2026-09-16",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225671",
+    "site": "eee",
+    "title": "2026학년도 현장실습 전공적합성 확인서 제출 안내",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225671",
+    "posted_date": "2026-09-16",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225635",
+    "site": "eee",
+    "title": "[필독-전자전기공학부] 2026-2학기 졸업평가 안내",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225635",
+    "posted_date": "2026-09-16",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225333",
+    "site": "eee",
+    "title": "국내외 타 대학 학점교류 및 교환학생 성적인정 절차 안내(GLS)",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225333",
+    "posted_date": "2026-09-10",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225163",
+    "site": "eee",
+    "title": "(필독) 장학금 추천서 작성 및 날인 요청 절차 안내",
+    "url": "https://eee.skku.edu/eee/notice.do?mode=view&articleNo=225163",
+    "posted_date": "2026-09-09",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138879&itemId=897D1A669E3FC1C399F99598D46465D1TTCWRS",
+    "site": "eee",
+    "title": "[학사] 2026학년도 2학기 성적공시 및 이의신청 기간 안내",
+    "url": "https://eee.skku.edu/eee/notice_total.do?mode=view&link=null&viewBoardId=138879&itemId=897D1A669E3FC1C399F99598D46465D1TTCWRS",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142277",
+    "site": "skku",
+    "title": "[한국장학재단] 2027학년도 1학기 국가근로장학금 1차 학생신청 기간 안내(11.24.(화) 9시 ~ 2027.1.7.(목) 오후 6시까지)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142277",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143027",
+    "site": "skku",
+    "title": "[인사캠] 2027년 1월 체력증진센터(경영관, 600주년기념관) 회원모집 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143027",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143025",
+    "site": "skku",
+    "title": "[성균관대학교]자연과학캠퍼스 제3공학관(가칭) 신축공사 설계 용역 제안 공모",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143025",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143024",
+    "site": "skku",
+    "title": "2026학년도 2학기 성대신문사 수습기자 모집 ~ 12/26(토)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143024",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=143015",
+    "site": "skku",
+    "title": "2027년 종근당고촌재단 무상기숙사 장학생 모집 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=143015",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142305",
+    "site": "skku",
+    "title": "2027년 1학기 한국농어촌희망재단 「청년창업농장학금」장학생 선발 안내(26.12.1 10:00 ~ 27.1.5 17:00)",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=142305",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=143014",
+    "site": "skku",
+    "title": "2027년 종근당고촌재단 생활비 장학생 모집 공고",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice06.do?mode=view&articleNo=143014",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143012",
+    "site": "skku",
+    "title": "2026학년도 2학기 성적공시 및 이의신청 기간 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143012",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143010",
+    "site": "skku",
+    "title": "[학생인재개발팀/대학일자리플러스센터] 2026 겨울방학 외국계 취업역량강화 캠프",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143010",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-22",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143008",
+    "site": "skku",
+    "title": "[학생인재개발팀/대학일자리플러스센터] 2026 겨울방학 대학원생 취업역량강화 프로그램",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143008",
+    "posted_date": "2026-12-21",
+    "first_seen": "2026-12-22",
+    "notified": true
   }
 ]
