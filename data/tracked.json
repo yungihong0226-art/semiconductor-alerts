@@ -1774,7 +1774,7 @@
     "period": "2026-12-08 ~ 2027-01-04",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-12",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "open",
     "source_query_group": "aggregator",
     "url_verified": true
@@ -1790,8 +1790,8 @@
     "period": "~ 2026-12-23 (조기마감 가능)",
     "deadline": "2026-12-23",
     "first_seen": "2026-12-14",
-    "last_checked": "2026-12-23",
-    "status": "open",
+    "last_checked": "2026-12-24",
+    "status": "closed",
     "source_query_group": "general",
     "url_verified": true
   },
@@ -1854,7 +1854,7 @@
     "period": null,
     "deadline": "2027-01-08",
     "first_seen": "2026-12-20",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "open",
     "source_query_group": "general",
     "url_verified": true
@@ -1870,7 +1870,7 @@
     "period": null,
     "deadline": "2027-01-03",
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "open",
     "source_query_group": "roundup",
     "url_verified": true
