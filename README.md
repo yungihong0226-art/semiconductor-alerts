@@ -1,63 +1,60 @@
-# 반도체 공모전/교육/지원사업 알림 & 성균관대 공지사항
+# 반도체 공모전/교육/지원사업/인턴십/서포터즈 + 성균관대 공지사항 알리미
 
-마지막 업데이트: 2026-12-24 09:03 KST
+마지막 업데이트: 2026-12-25 09:03 KST
 
-**전체 진행중: 27건** (공모전 0건 / 교육 22건 / 지원사업 2건 / 인턴십 1건 / 서포터즈 2건)
+전체 진행중: 26건
+- 교육: 21건
+- 지원사업: 2건
+- 인턴십: 1건
+- 서포터즈: 2건
 
 ⚠️ 이 목록은 웹 검색과 주요 기관 직접 확인 기반이며, 교수님 추천·학과 게시판·에브리타임같은 교내 채널은 포함되지 않습니다. 아래 플랫폼/기관도 주기적으로 직접 확인하세요: [위비티](https://www.wevity.com) | [씨굿](https://www.thinkcontest.com) | [링커리어](https://linkareer.com) | [올콘](https://www.all-con.co.kr) | [캐퍼스픽](https://www.campuspick.com) | [KSIA교육](https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040) | [서울대ISRC](https://isrc.snu.ac.kr/edu/) | [나노종합기술원](https://www.nnfc.re.kr/bbs/BBSMSTR_000000000001/list.do) | [IDEC교육](https://academy.idec.or.kr/track/apply/list/)
 
-## 교육 (22건)
+## 교육 (21건)
 
-#### 반도체 소자 이해 및 MOSCAP 제조 실습 (D-0)
-- 주최: 포항공과대학교(POSTECH) · 한국반도체산업협회(KSIA, 반도체인프라활용현장인력양성사업)
-- 모집기간: 2026-12-21 ~ 2026-12-24
-- 모집대상: 예비취업자(4학년·기졸업자 우선, 선착순 마감, 반도체 물리 기초지식 권장)
-- 설명: 포항공대에서 반도체 소자 이해와 MOSCAP 제조 실습을 진행하는 예비취업자 교육과정
-- 링크: https://infra.ksia.or.kr/user/Wo/WoUser0101V.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040&WO_SEQ=639
-
-#### 반도체패키지 설계 및 CAE 해석 엔지니어링 스쿨 2기 (D-5)
+#### 반도체패키지 설계 및 CAE 해석 엔지니어링 스쿨 2기 (D-4)
 - 주최: 앤시스코리아(Ansys Korea)
 - 모집기간: 2026-12-30 ~ 2027-07-02
 - 모집대상: 전문학사 이상 학위 소지자(졸업예정자 포함), 6개월 풀타임 몰입교육 가능자, 국민내일배움카드 발급 가능자 (재학생 지원 가능 여부 확인필요)
 - 설명: 반도체 패키지 설계·CAE 해석 전문인력을 기르는 6개월 국비지원 실무교육과정 모집
 - 링크: https://www.superookie.com/activities/6af26fc3cefb7d45c95bb5a3
 
-#### 한국폴리텍대학 인천캠퍼스 반도체전자과 (온라인 무료교육) (D-7)
+#### 한국폴리텍대학 인천캠퍼스 반도체전자과 (온라인 무료교육) (D-6)
 - 주최: 한국폴리텍대학 인천캠퍼스
 - 모집기간: 2026-11-02 ~ 2026-12-31
 - 모집대상: 확인필요 (일반 지원 가능, 온라인 과정)
 - 설명: 반도체전자과 온라인 무료교육 17명 모집
 - 링크: https://linkareer.com/activity/365043
 
-#### [대한상공회의소 경기도팹리스아카데미] AI 시스템반도체 설계(3기) 1월 개강 채용연계과정 모집 (D-11)
+#### [대한상공회의소 경기도팹리스아카데미] AI 시스템반도체 설계(3기) 1월 개강 채용연계과정 모집 (D-10)
 - 주최: 대한상공회의소 경기도팹리스아카데미
 - 모집기간: 2026-12-08 ~ 2027-01-04
 - 모집대상: 반도체·전기전자·기계·컴퓨터공학·정보통신·SW 등 관련 전공 대학생·휴학생·졸업(예정)자
 - 설명: AI 시스템반도체 설계 실무를 배우는 채용연계형 교육과정 3기 교육생 모집(1월 개강)
 - 링크: https://www.all-con.co.kr/view/contest/545963
 
-#### [2027 반도체 취업 대비 신규과정] AI-Driven 첨단 반도체 아카데미 S-PASS 1기 교육생 모집 (D-12)
+#### [2027 반도체 취업 대비 신규과정] AI-Driven 첨단 반도체 아카데미 S-PASS 1기 교육생 모집 (D-11)
 - 주최: 네패스(고용노동부 지원)
 - 모집기간: 2026-12-15 ~ 2027-01-05
 - 모집대상: 이공계 전공 졸업(예정)자, 반도체 산업 취업 희망자
 - 설명: 이공계 졸업(예정)자 대상 420시간 실무형 반도체 아카데미 교육생 모집
 - 링크: https://www.all-con.co.kr/view/contest/546201
 
-#### SiC MOSFET 공정/측정 이론 및 측정 실습 (D-17)
+#### SiC MOSFET 공정/측정 이론 및 측정 실습 (D-16)
 - 주최: 금오공과대학교 · 한국반도체산업협회(KSIA, 반도체인프라활용현장인력양성사업)
 - 모집기간: 2026-12-15 ~ 2027-01-10
 - 모집대상: 재직자 대상(재직증명서 제출 필요, 재학생은 해당 없음)
 - 설명: 금오공대에서 진행하는 SiC MOSFET 공정 및 소자 측정 실습 재직자 교육과정
 - 링크: https://infra.ksia.or.kr/user/Wo/WoUser0101V.do?SCH_PRM_GB=001&TAB_ID=1&CURRENT_MENU_CODE=MENU0039&TOP_MENU_CODE=MENU0039&WO_SEQ=643
 
-#### 전북대학교 전력반도체 커스터마이징 과정 (재직자 대상) (D-97)
+#### 전북대학교 전력반도체 커스터마이징 과정 (재직자 대상) (D-96)
 - 주최: 한국반도체산업협회(KSIA) 반도체인프라활용현장인력양성사업 - 전북대학교
 - 모집기간: 2026-08-26 ~ 2027-03-31
 - 모집대상: 반도체 산업 재직자 (인원제한 없음)
 - 설명: 반도체 산업 재직자 대상 전력반도체 커스터마이징 실무 교육과정
 - 링크: https://infra.ksia.or.kr/user/Wo/WoUser0101V.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0039&TOP_MENU_CODE=MENU0040&WO_SEQ=153
 
-#### 반도체 설계 산업 및 기술의 이해(3차시) (D-188)
+#### 반도체 설계 산업 및 기술의 이해(3차시) (D-187)
 - 주최: 한국반도체산업협회(KSIA)
 - 모집기간: 2026-11-30 ~ 2027-06-30
 - 모집대상: 재직자 및 예비 재직자 대상(온라인, 인원제한 없음, 재학생 해당 여부 확인필요)
@@ -162,9 +159,10 @@
 - 설명: 온디바이스·임베디드 AI 분야 국비지원 전액무료 실무 부트캠프
 - 링크: https://www.all-con.co.kr/view/contest/546078
 
+
 ## 지원사업 (2건)
 
-#### 2026년 반도체융합전공 역량강화 지원 프로그램 (D-7)
+#### 2026년 반도체융합전공 역량강화 지원 프로그램 (D-6)
 - 주최: 전남대학교 반도체특성화대학사업단
 - 모집기간: 2026-04-15 ~ 2026-12-31
 - 모집대상: 전남대 반도체융합전공 재학생
@@ -178,18 +176,20 @@
 - 설명: 반도체 전공트랙 실무형 인재양성을 위한 성균관대 학부생 상시 모집(장학·인턴 연계 등 지원)
 - 링크: https://isrc-skku.co.kr/gboard/bbs/board.php?bo_table=notice&wr_id=71
 
+
 ## 인턴십 (1건)
 
-#### SK하이닉스 청년 Hy-Five 16기 인턴 모집 (D-15)
+#### SK하이닉스 청년 Hy-Five 16기 인턴 모집 (D-14)
 - 주최: SK하이닉스
 - 모집기간: 2027-01-08
 - 모집대상: 만 18~34세 미취업 청년(대학생/휴학생 포함 가능) - 확인필요
 - 설명: 직무교육 후 SK하이닉스 협력사 인턴십 연계, 정규직 전환 기회 제공
 - 링크: https://linkareer.com/activity/371834
 
+
 ## 서포터즈 (2건)
 
-#### SEMI 대학생 기자단 'SEMIgizer' 7기 모집 (D-10)
+#### SEMI 대학생 기자단 'SEMIgizer' 7기 모집 (D-9)
 - 주최: SEMI Korea
 - 모집기간: 2027-01-03
 - 모집대상: 이공계 대학생(졸업생 지원 불가)
@@ -203,9 +203,10 @@
 - 설명: 반도체기업 탐방·현직자 인터뷰 등 콘텐츠를 기획하는 대학생 기자단(3기) 모집
 - 링크: https://www.superookie.com/activities/632967268b129f28150fb4fc
 
+
 ---
 
-오늘의 institution_rotation_index: 4 (삼성전자 DS부문 대학생 인턴, SK하이닉스 Hy-Po, LG이노텍 반도체, DB하이텍 채용, 삼성전자 샤이닝스타 서포터즈, SK하이닉스 Hy-Five 청년프로그램, Applied Materials Reals 서포터즈, Tokyo Electron Korea TEL mate 서포터즈)
+오늘의 institution_rotation_index: 0 (연세대 반도체특성화대학 사업단, 고려대 반도체공학, 삼성전자 미래기술육성재단, 한양대 반도체공학과, 경기도 반도체산업전문인력양성사업, 나노기술연구협의회 나노기술교육과정, UST 동계/하계 연구인턴십)
 
 ## 성균관대 공지사항
 
@@ -234,15 +235,15 @@ _반도체 공모전 목록과는 별개로, 성균관대 전자전기공학부 
 - [제20회 한미학생회의(KASC 20) 참가자 모집](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143093) — 2026-12-24
 - [[산학협력 학생성과 발표&전시회 평가자를 추가 모집 합니다(선착순10명)](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143090) — 2026-12-24
 - [2027-2028 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143092) — 2026-12-24
+- [[홍보팀] 국가근로장학생 모집 안내(~ 26. 12. 28.(월) / 2명)](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143114) — 2026-12-24
+- [✨성균인들이 뽑는 '2027 올해의 인성가언'✨](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143112) — 2026-12-24
+- [[모집] 최근 발목 접질린 환자를 위한 재활 운동 프로그램 참여자를 모집합니다.](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143105) — 2026-12-24
+- [2027학년도 인슐레이션 코리아 드림재단 장학생 선발공고(Korean student & Foreign student)](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142674) — 2026-12-24
+- [2027년 이한열장학생 선발안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143104) — 2026-12-24
+- [2027년 우양재단 마루,나래,다솜 장학생 선발안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143103) — 2026-12-24
 - [2027학년도 1학기 대학생 연합생활관 신규 입주자 선발 안내 (~12/29 오전10시)](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143088) — 2026-12-23
 - [[학생인재개발팀/대학일자리플러스센터] 2026 겨울방학 졸업선배 직무 아카데미](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143087) — 2026-12-23
 - [성균관대학교 소프트웨어융합대학 자체계약직원 채용(~12월31일 15:00)](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143081) — 2026-12-23
 - [★커피 기프티콘 지급★ 국가 수준 AI 활용 실태조사 체계 구축 예비조사](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143084) — 2026-12-23
 - [성균관대학교 정보및지능시스템 연구실 연구비 관리 행정직원 채용 공고](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143077) — 2026-12-23
 - [[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142082) — 2026-12-23
-- [[연구 참여자 모집] 소셜미디어 콘텐츠 이용에 관한 실험 연구 참여자 모집](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143076) — 2026-12-23
-- [(자)1398피트니스센터 1월등록](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143073) — 2026-12-23
-- [[인공지능혁신융합대학사업단] 2026년 AICOSS 창업 릴레이 전문가 특강 X AWS 생성형 AI에서 에이전틱 AI까지](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143068) — 2026-12-23
-- [2027학년도 1학기 휴학/복학/재입학 신청 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143067) — 2026-12-23
-- [[AI 부트캠프사업단] 딥엑스(DEEPX) 경진대회 NPU Physical AI Challenge 2027 설명회 개최 및 참석 신청 안내](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143054) — 2026-12-22
-- [[입학처] 2027학년도 편입학 필답 시험 교통 통제 단기근로(아르바이트) 모집](https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143056) — 2026-12-22
