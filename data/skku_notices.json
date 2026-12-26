@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#외국인유학생지원팀 관련 촉탁직원 채용 공고",
-    "site": "skku",
-    "title": "외국인유학생지원팀 관련 촉탁직원 채용 공고",
-    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
-    "posted_date": null,
-    "first_seen": "2026-10-16",
-    "notified": true
-  },
-  {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#외대부고캠프 대학생 멘토 모집",
     "site": "skku",
     "title": "외대부고캠프 대학생 멘토 모집",
@@ -4497,6 +4488,15 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=143103",
     "posted_date": "2026-12-24",
     "first_seen": "2026-12-25",
+    "notified": true
+  },
+  {
+    "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142957",
+    "site": "skku",
+    "title": "[현대자동차그룹 자율주행챌린지 2027] 참가자 모집 안내",
+    "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142957",
+    "posted_date": "2026-12",
+    "first_seen": "2026-12-26",
     "notified": true
   }
 ]
