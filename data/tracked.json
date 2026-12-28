@@ -1803,10 +1803,10 @@
     "description": "온디바이스·임베디드 AI 분야 국비지원 전액무료 실무 부트캠프",
     "target": "확인필요 (국비지원 취업교육, 재학생 해당 여부 확인필요)",
     "url": "https://www.all-con.co.kr/view/contest/546078",
-    "period": null,
-    "deadline": null,
+    "period": "2026-12-30 ~ 2027-05-20",
+    "deadline": "2027-01-06",
     "first_seen": "2026-12-14",
-    "last_checked": "2026-12-27",
+    "last_checked": "2026-12-28",
     "status": "open",
     "source_query_group": "school",
     "url_verified": true
@@ -1854,7 +1854,7 @@
     "period": null,
     "deadline": "2027-01-08",
     "first_seen": "2026-12-20",
-    "last_checked": "2026-12-27",
+    "last_checked": "2026-12-28",
     "status": "open",
     "source_query_group": "general",
     "url_verified": true
@@ -1870,7 +1870,7 @@
     "period": null,
     "deadline": "2027-01-03",
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-27",
+    "last_checked": "2026-12-28",
     "status": "open",
     "source_query_group": "roundup",
     "url_verified": true
@@ -1934,7 +1934,7 @@
     "period": "2027-01-13 ~ 2027-01-22 (교육기간, 모집마감일은 본문에 명시 없음)",
     "deadline": null,
     "first_seen": "2026-12-26",
-    "last_checked": "2026-12-27",
+    "last_checked": "2026-12-28",
     "status": "open",
     "source_query_group": "direct",
     "url_verified": true
@@ -1950,7 +1950,7 @@
     "period": "2026-12-23 ~ 2027-01-06",
     "deadline": "2027-01-06",
     "first_seen": "2026-12-26",
-    "last_checked": "2026-12-27",
+    "last_checked": "2026-12-28",
     "status": "open",
     "source_query_group": "direct",
     "url_verified": true
@@ -1966,7 +1966,7 @@
     "period": "2027-01-01 ~ 2027-01-11",
     "deadline": "2027-01-11",
     "first_seen": "2026-12-26",
-    "last_checked": "2026-12-27",
+    "last_checked": "2026-12-28",
     "status": "open",
     "source_query_group": "direct",
     "url_verified": true
