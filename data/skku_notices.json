@@ -4425,7 +4425,7 @@
     "url": "https://eee.skku.edu/eee/notice.do",
     "posted_date": "2026-12-28",
     "first_seen": "2027-01-01",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://eee.skku.edu/eee/notice.do#[행사/세미나] <2027 양자정보특강> 개최",
@@ -4434,7 +4434,7 @@
     "url": "https://eee.skku.edu/eee/notice.do",
     "posted_date": "2026-12-31",
     "first_seen": "2027-01-01",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://eee.skku.edu/eee/notice.do#제37회 졸업발표회 우수작 수상팀 공지",
@@ -4443,7 +4443,7 @@
     "url": "https://eee.skku.edu/eee/notice.do",
     "posted_date": "2026-12-29",
     "first_seen": "2027-01-01",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://eee.skku.edu/eee/notice.do#2026학년도 학부생 만족도 조사(~12.27.(일))",
@@ -4452,7 +4452,7 @@
     "url": "https://eee.skku.edu/eee/notice.do",
     "posted_date": "2026-12-25",
     "first_seen": "2027-01-01",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://eee.skku.edu/eee/notice_total.do#2027년 2월 학위취득 예정 대학원생의 학위논문 제출기한 연장 안내",
@@ -4461,7 +4461,7 @@
     "url": "https://eee.skku.edu/eee/notice_total.do",
     "posted_date": "2026-12-30",
     "first_seen": "2027-01-01",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[장학] 2027년도 정수장학회 신규 장학생 신청 안내(~2027년 1월 10일(일)까지 ★기한엄수)",
@@ -4470,7 +4470,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-30",
     "first_seen": "2027-01-01",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[일반] 12/31(목) 행정부문 운영 안내",
@@ -4479,7 +4479,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-30",
     "first_seen": "2027-01-01",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[학사] 교무팀 창구 단축운영 안내(12/31, 목)",
@@ -4488,7 +4488,7 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-30",
     "first_seen": "2027-01-01",
-    "notified": false
+    "notified": true
   },
   {
     "id": "https://www.skku.edu/skku/campus/skk_comm/notice01.do#[채용/모집] [대학혁신과공유센터] 제26회 융합기초프로젝트 최종 선발자 공지",
@@ -4497,6 +4497,6 @@
     "url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do",
     "posted_date": "2026-12-30",
     "first_seen": "2027-01-01",
-    "notified": false
+    "notified": true
   }
 ]
